@@ -74,18 +74,6 @@ const ALL_ITEMS = [
     color: "#d97706",
   },
   {
-    key: "freelance",
-    tags: ["フリーランス", "副業", "リモートワーク", "在宅", "案件", "エンジニア", "クラウドソーシング", "独立"],
-    href: "https://px.a8.net/svt/ejp?a8mat=45A0UT+9CDXKI+5R1M+5YJRM",
-    badge: "💼 案件獲得",
-    badgeColor: "#7c3aed",
-    title: "フリーランスボード",
-    tagline: "フリーランス案件No.1｜AIエンジニア案件多数",
-    desc: "AIスキルを活かしてフリーランス転身。AI・機械学習系案件が豊富で単価も高い。無料登録で案件を即チェック。",
-    cta: "無料で案件を見る →",
-    color: "#7c3aed",
-  },
-  {
     key: "ablenet",
     tags: ["vps", "クラウド", "サーバー", "インフラ", "hosting", "aws", "azure", "gcp", "開発"],
     href: "https://px.a8.net/svt/ejp?a8mat=4B1R5T+4Q9ZSI+4NIK+5YJRM",

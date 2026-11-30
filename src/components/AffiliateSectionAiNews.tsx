@@ -128,16 +128,6 @@ const items = [
     color: "#d97706",
   },
   {
-    href: "https://px.a8.net/svt/ejp?a8mat=45A0UT+9CDXKI+5R1M+5YJRM",
-    badge: "💻 AI副業・フリーランス",
-    badgeColor: "#7c3aed",
-    title: "フリーランスボード",
-    tagline: "AIエンジニア・フリーランス案件を探すなら",
-    desc: "AI活用エンジニア向けフリーランス案件多数。ChatGPT・LLM開発などのAI系案件も豊富。新規無料会員登録で30,000円報酬。",
-    cta: "無料で案件を探す →",
-    color: "#7c3aed",
-  },
-  {
     href: "https://px.a8.net/svt/ejp?a8mat=4B1R5T+4Q9ZSI+4NIK+5YJRM",
     badge: "🖥️ AIサーバー・VPS",
     badgeColor: "#0f766e",
