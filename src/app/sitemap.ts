@@ -422,6 +422,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
+    // 2026-12-01 新規追加：AIツール比較コンテンツ3本（ChatGPT Plus/Claude Pro/Gemini Advanced比較・Notion AI vs ChatGPT・Perplexity vs Google検索）
+    {
+      url: `${BASE_URL}/chatgpt-plus-claude-pro-gemini-advanced-hikaku`,
+      lastModified: new Date("2026-12-01"),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/notion-ai-vs-chatgpt`,
+      lastModified: new Date("2026-12-01"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${BASE_URL}/perplexity-vs-google-kensaku`,
+      lastModified: new Date("2026-12-01"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
     ...tagUrls,
     ...articleUrls,
   ];

@@ -48,6 +48,9 @@ const TAG_GUIDES: { keywords: string[]; guide: Guide }[] = [
   { keywords: ["文字起こし", "transcription", "議事録", "whisper", "notta", "rimo voice", "tl;dv"], guide: { href: "/ai-transcription-guide", label: "AI文字起こし・議事録ツール比較", emoji: "📝" } },
   { keywords: ["画像生成 比較", "ideogram", "dall-e 3 比較", "画像生成ツール比較"], guide: { href: "/ai-image-comparison", label: "AI画像生成ツール徹底比較", emoji: "🆚" } },
   { keywords: ["aiツール比較", "ツール比較", "tool comparison"], guide: { href: "/ai-tools-comparison", label: "AIツール徹底比較", emoji: "⚖️" } },
+  { keywords: ["chatgpt plus", "claude pro", "gemini advanced", "有料プラン", "課金", "どっちに課金"], guide: { href: "/chatgpt-plus-claude-pro-gemini-advanced-hikaku", label: "ChatGPT Plus vs Claude Pro vs Gemini Advanced比較", emoji: "💳" } },
+  { keywords: ["notion ai chatgpt", "notion chatgpt 比較", "メモ管理 ai"], guide: { href: "/notion-ai-vs-chatgpt", label: "Notion AI vs ChatGPT比較", emoji: "📝" } },
+  { keywords: ["perplexity google", "ai検索 google", "検索エンジン 比較"], guide: { href: "/perplexity-vs-google-kensaku", label: "Perplexity vs Google検索比較", emoji: "🔎" } },
   { keywords: ["ブログ運営", "記事自動生成", "ai ブログ", "ブログ自動化"], guide: { href: "/ai-blog-automation", label: "AIで記事を自動生成するブログ運営ツールの選び方", emoji: "📰" } },
 ];
 
