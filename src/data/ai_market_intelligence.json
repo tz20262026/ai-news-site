@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T17:54:14.148836+09:00",
-  "aiJudgment": "開発はReplitがリード。多機能Manusが複数分野で挑戦状を叩きつけ、クリエイティブはMidjourneyが王座を維持。Soraの撤退は市場の厳しさを示す。",
+  "updatedAt": "2026-12-02T01:30:15.970806+09:00",
+  "aiJudgment": "開発ではReplitが対話型で先行。クリエイティブではSoraの終了でMidjourneyの地位が盤石に。Manusは多機能化で存在感を増す。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "「チャットを通じたアプリ構築」という具体的な進化を示し、開発の未来を提示。情報が不透明な他ツールを圧倒し、明確なリーダーシップを確立した。",
+      "reason": "チャットベースでのアプリ構築という具体的な新機能を発表し、開発体験の革新をリード。明確な製品ページで将来性を示しているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "Pricing",
-          "newFeature": "AIエージェントでアプリ構築",
+          "price": "プランによる",
+          "newFeature": "チャットを通じたアプリ構築機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットを通じてアプリケーションを構築するAIコーディングエージェント。"
+          "summary": "チャットで対話しながらアプリケーションを構築できるAIコーディングアシスタント。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "アップデート情報なし",
-          "rating": 3,
+          "price": "プランによる",
+          "newFeature": "情報なし",
+          "rating": 4,
           "badge": null,
-          "summary": "Anthropicが提供するコーディング支援AI。現在セキュリティ検証中。"
+          "summary": "Anthropic社のClaudeをベースにしたコーディング支援AI。今回は情報更新なし。"
         }
       ]
     },
@@ -40,16 +40,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "「Manus 2.0」としてスライド・ウェブサイト作成機能を強化。単一ツールで多様な業務をカバーする統合的な能力を示し、この分野で他の追随を許さない。",
+      "reason": "Manus 2.0を発表し、ビデオやゲーム作成機能を追加。単なる資料作成ツールから、より広範な業務をカバーする統合プラットフォームへと進化しているため。",
       "tools": [
         {
-          "id": "manus-productivity",
+          "id": "manus",
           "name": "Manus",
-          "price": "Pricing",
-          "newFeature": "Manus 2.0発表、多機能化",
+          "price": "プランによる",
+          "newFeature": "Manus 2.0発表、ゲーム・ビデオ作成機能追加",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト等をAIで自動化する統合生産性ツール。"
+          "summary": "スライド、ウェブ、ゲームなど多様なコンテンツを生成する統合AIプラットフォーム。"
         }
       ]
     },
@@ -61,45 +61,29 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合のSoraがサービス終了を告知する中、Midjourneyは「世界で最も美しいAIモデル」としての地位を固守。安定性と圧倒的な品質でクリエイティブ分野の王座を維持。",
+      "reason": "競合のSoraがサービス終了を告知したことで、高品質な生成AI市場における独走状態が確定的に。今後の新プロジェクトへの期待も高い。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "要確認",
-          "newFeature": "新規プロジェクトを複数計画中",
+          "price": "サブスクリプション",
+          "newFeature": "複数の新プロジェクトを公開予定",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいと評される、高品質な画像生成AI。"
-        },
-        {
-          "id": "manus-creative",
-          "name": "Manus",
-          "price": "Pricing",
-          "newFeature": "ゲーム・動画生成機能を新規追加",
-          "rating": 4,
-          "badge": null,
-          "summary": "デザイン、動画、ゲーム、音楽など多様なクリエイティブを生成。"
+          "summary": "高品質な画像を生成することで知られるAI画像生成サービス。芸術的な表現に強い。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "サービス終了を告知",
+          "newFeature": "2026年にサービス終了を告知",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。WebアプリとAPIのサービス終了が決定。"
+          "summary": "OpenAIの動画生成AI。Web/Appは2026年4月、APIは9月に終了予定。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Manus",
-      "existingTool": "Replit Agent",
-      "message": "下克上の兆し：多機能型Manusが、特化型Replit Agentの開発領域に挑戦"
-    }
-  ]
+  "alerts": []
 }
