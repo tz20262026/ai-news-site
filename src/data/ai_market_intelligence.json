@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T01:30:15.970806+09:00",
-  "aiJudgment": "開発ではReplitが対話型で先行。クリエイティブではSoraの終了でMidjourneyの地位が盤石に。Manusは多機能化で存在感を増す。",
+  "updatedAt": "2026-12-03T06:56:12.686225+09:00",
+  "aiJudgment": "開発ツール市場は対話型UIが主流に。一方、Manusのような多機能型が専門ツールに挑戦状を叩きつける構図が鮮明化。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,34 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットベースでのアプリ構築という具体的な新機能を発表し、開発体験の革新をリード。明確な製品ページで将来性を示しているため。",
+      "reason": "Replit Agentは、チャットベースで直接的な開発が可能。既存の強力なReplit開発環境との統合により、アイデアから実装までの速度で他を圧倒しているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "プランによる",
-          "newFeature": "チャットを通じたアプリ構築機能",
+          "price": "有料プランあり",
+          "newFeature": "チャット経由でのアプリ構築機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットで対話しながらアプリケーションを構築できるAIコーディングアシスタント。"
+          "summary": "チャットでの対話を通じて、アプリケーションを構築・開発できるAIコーディングエージェント。"
         },
         {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "プランによる",
-          "newFeature": "情報なし",
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "ゲーム作成、ビデオ生成機能が追加",
           "rating": 4,
           "badge": null,
-          "summary": "Anthropic社のClaudeをベースにしたコーディング支援AI。今回は情報更新なし。"
+          "summary": "Webサイト、スライド、ゲームなど多様なコンテンツを生成できる統合AIプラットフォーム。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "有料プランあり",
+          "newFeature": "プロンプトによるアプリ・Webサイト構築",
+          "rating": 4,
+          "badge": null,
+          "summary": "プロンプト入力から、アプリやWebサイトなどを迅速に構築できる開発プラットフォーム。"
         }
       ]
     },
@@ -40,16 +49,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "Manus 2.0を発表し、ビデオやゲーム作成機能を追加。単なる資料作成ツールから、より広範な業務をカバーする統合プラットフォームへと進化しているため。",
+      "reason": "Manusはスライド作成からSlack連携まで、ビジネスシーンにおける多様な事務作業をAIで自動化・効率化する多機能性で際立っているため。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "プランによる",
-          "newFeature": "Manus 2.0発表、ゲーム・ビデオ作成機能追加",
+          "price": "有料プランあり",
+          "newFeature": "スライド作成、Slack連携など",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "スライド、ウェブ、ゲームなど多様なコンテンツを生成する統合AIプラットフォーム。"
+          "summary": "スライド作成、ドキュメント検索、Slack連携など、日常業務を自動化・効率化する機能を提供。"
         }
       ]
     },
@@ -61,29 +70,55 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合のSoraがサービス終了を告知したことで、高品質な生成AI市場における独走状態が確定的に。今後の新プロジェクトへの期待も高い。",
+      "reason": "Midjourneyは、画像生成分野において圧倒的な品質と芸術性で市場をリードし続けている。その表現力は他の追随を許さず、クリエイターの想像力を最大限に引き出すため。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "サブスクリプション",
-          "newFeature": "複数の新プロジェクトを公開予定",
+          "price": "有料プランあり",
+          "newFeature": "人間性を増幅する新インフラを構築中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "高品質な画像を生成することで知られるAI画像生成サービス。芸術的な表現に強い。"
+          "summary": "世界で最も美しいAIモデルと評される、高品質な画像生成に特化したAIサービス。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "2026年にサービス終了を告知",
-          "rating": 1,
+          "price": "未公開",
+          "newFeature": "テキストからの高品質な動画生成",
+          "rating": 5,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。Web/Appは2026年4月、APIは9月に終了予定。"
+          "summary": "テキストプロンプトから高品質でリアルな動画を生成する、OpenAI開発のAIモデル。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "ビデオ・音楽・ゲーム生成機能を追加",
+          "rating": 4,
+          "badge": null,
+          "summary": "画像、音楽、ビデオ、ゲームなど、複数のクリエイティブ領域をカバーする多機能生成AI。"
         }
       ]
     }
   ],
-  "newToolsToday": [],
-  "alerts": []
+  "newToolsToday": [
+    {
+      "name": "Lovable",
+      "summary": "プロンプトからアプリやWebサイトを迅速に構築できる開発プラットフォーム。内部ツール作成にも対応。",
+      "category": "development",
+      "price": "有料プランあり",
+      "discoveredAt": "2024-05-21T10:00:00Z",
+      "isChallenging": true,
+      "challengingTool": "Replit Agent"
+    }
+  ],
+  "alerts": [
+    {
+      "alertType": "challenger",
+      "newTool": "Lovable",
+      "existingTool": "Replit Agent",
+      "message": "下克上の兆し：新星Lovableが、プロンプトベースの高速開発でReplit Agentの地位を脅かす可能性。"
+    }
+  ]
 }
