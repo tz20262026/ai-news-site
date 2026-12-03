@@ -168,10 +168,10 @@ export default function Page() {
 
       <div className="max-w-3xl mx-auto px-4 py-12">
         {/* パンくず */}
-        <nav aria-label="パンくずリスト" className="mb-6 text-xs text-gray-500">
+        <nav aria-label="パンくずリスト" className="mb-6 text-xs text-gray-300">
           <Link href="/" className="hover:text-blue-400 transition-colors">ホーム</Link>
           <span className="mx-1.5">/</span>
-          <span className="text-gray-400">Notion AI vs ChatGPT 比較</span>
+          <span className="text-gray-300">Notion AI vs ChatGPT 比較</span>
         </nav>
 
         {/* ヒーロー */}
@@ -180,7 +180,7 @@ export default function Page() {
             📝 2026年最新版
           </span>
           <h1 className="text-3xl sm:text-4xl font-black mb-4 leading-tight">
-            Notion AI <span className="text-gray-400">vs</span> ChatGPT
+            Notion AI <span className="text-gray-300">vs</span> ChatGPT
             <br />
             <span className="text-xl text-gray-300 font-bold">【メモ・タスク管理にはどっちを使うべき？】</span>
           </h1>

@@ -203,10 +203,10 @@ export default function Page() {
 
       <main className="min-h-screen bg-gray-950 text-gray-200">
         {/* パンくず */}
-        <nav aria-label="パンくずリスト" className="max-w-4xl mx-auto px-4 pt-6 text-xs text-gray-500">
+        <nav aria-label="パンくずリスト" className="max-w-4xl mx-auto px-4 pt-6 text-xs text-gray-300">
           <Link href="/" className="hover:text-blue-400 transition-colors">ホーム</Link>
           <span className="mx-1.5">/</span>
-          <span className="text-gray-400">ChatGPT Plus vs Claude Pro vs Gemini Advanced 比較</span>
+          <span className="text-gray-300">ChatGPT Plus vs Claude Pro vs Gemini Advanced 比較</span>
         </nav>
 
         {/* ヒーロー */}
@@ -264,7 +264,7 @@ export default function Page() {
                     {PLANS.map((p) => (
                       <th key={p.id} className="px-4 py-3 text-center">
                         <div className={`font-black text-base ${p.color}`}>{p.name}</div>
-                        <div className="text-gray-400 text-xs font-normal">{p.maker}</div>
+                        <div className="text-gray-300 text-xs font-normal">{p.maker}</div>
                       </th>
                     ))}
                   </tr>
@@ -289,7 +289,7 @@ export default function Page() {
                 </tbody>
               </table>
             </div>
-            <p className="text-gray-500 text-xs mt-3 text-center">
+            <p className="text-gray-300 text-xs mt-3 text-center">
               ※ 価格・仕様は2026年12月時点の公開情報に基づきます。各社の価格改定・キャンペーンは公式サイトで最新情報をご確認ください。
             </p>
           </div>
