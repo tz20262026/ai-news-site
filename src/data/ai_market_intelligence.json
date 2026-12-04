@@ -1,43 +1,34 @@
 {
-  "updatedAt": "2026-12-03T06:56:12.686225+09:00",
-  "aiJudgment": "開発ツール市場は対話型UIが主流に。一方、Manusのような多機能型が専門ツールに挑戦状を叩きつける構図が鮮明化。",
+  "updatedAt": "2026-12-04T10:23:59.659233+09:00",
+  "aiJudgment": "開発市場ではClaudeが新エージェントで攻勢。クリエイティブではSora終了でMidjourney独走。多機能化も進む。",
   "segments": [
     {
       "id": "development",
       "label": "開発",
       "icon": "code",
       "winner": {
-        "name": "Replit Agent",
+        "name": "Claude Code",
         "tagline": "今月の最強選択"
       },
-      "reason": "Replit Agentは、チャットベースで直接的な開発が可能。既存の強力なReplit開発環境との統合により、アイデアから実装までの速度で他を圧倒しているため。",
+      "reason": "「Claude Duet」の発表は、単なるコード生成を超え、自律的に作業を進めるエージェント機能への進化を示唆。開発のパラダイムを変える可能性を秘めており、今月の注目度で他を圧倒した。",
       "tools": [
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "price": "有料プランが必要",
+          "newFeature": "新機能「Claude Duet」が発表",
+          "rating": 5,
+          "badge": "AI's Choice",
+          "summary": "Anthropicのコーディング支援AI。思考パートナーとして大規模な開発を支援。"
+        },
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "有料プランあり",
-          "newFeature": "チャット経由でのアプリ構築機能",
+          "price": "要確認",
+          "newFeature": "チャットによるアプリ構築エージェント",
           "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "チャットでの対話を通じて、アプリケーションを構築・開発できるAIコーディングエージェント。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "ゲーム作成、ビデオ生成機能が追加",
-          "rating": 4,
           "badge": null,
-          "summary": "Webサイト、スライド、ゲームなど多様なコンテンツを生成できる統合AIプラットフォーム。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "有料プランあり",
-          "newFeature": "プロンプトによるアプリ・Webサイト構築",
-          "rating": 4,
-          "badge": null,
-          "summary": "プロンプト入力から、アプリやWebサイトなどを迅速に構築できる開発プラットフォーム。"
+          "summary": "チャットでアプリを構築できるAIコーディングエージェント。開発プロセスを自動化。"
         }
       ]
     },
@@ -49,16 +40,25 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "Manusはスライド作成からSlack連携まで、ビジネスシーンにおける多様な事務作業をAIで自動化・効率化する多機能性で際立っているため。",
+      "reason": "スライド作成からウェブサイト構築、ゲームや動画生成まで、単一ツールで幅広い業務をカバー。Manus 2.0へのアップデートで機能が大幅に拡充され、他の追随を許さない汎用性を獲得した。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "スライド作成、Slack連携など",
-          "rating": 5,
+          "price": "要確認",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成機能追加",
+          "rating": 4,
           "badge": "AI's Choice",
-          "summary": "スライド作成、ドキュメント検索、Slack連携など、日常業務を自動化・効率化する機能を提供。"
+          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。Slack連携も可能。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "不明",
+          "newFeature": "情報なし（トラッカーのみ検出）",
+          "rating": 1,
+          "badge": null,
+          "summary": "詳細不明のツール。公式サイトからはトラッキングピクセルのみが検出された。"
         }
       ]
     },
@@ -70,45 +70,36 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "Midjourneyは、画像生成分野において圧倒的な品質と芸術性で市場をリードし続けている。その表現力は他の追随を許さず、クリエイターの想像力を最大限に引き出すため。",
+      "reason": "競合のSoraがサービス終了を発表した一方、Midjourneyは壮大なビジョンと共に複数の新プロジェクト計画を発表。市場での支配的地位をさらに固める動きを見せている。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プランあり",
-          "newFeature": "人間性を増幅する新インフラを構築中",
+          "price": "有料プラン",
+          "newFeature": "新プロジェクトを複数計画中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルと評される、高品質な画像生成に特化したAIサービス。"
+          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。芸術的な表現力に定評がある。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "未公開",
-          "newFeature": "テキストからの高品質な動画生成",
-          "rating": 5,
+          "price": "サービス終了",
+          "newFeature": "2026年にサービス完全終了を発表",
+          "rating": 1,
           "badge": null,
-          "summary": "テキストプロンプトから高品質でリアルな動画を生成する、OpenAI開発のAIモデル。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "ビデオ・音楽・ゲーム生成機能を追加",
-          "rating": 4,
-          "badge": null,
-          "summary": "画像、音楽、ビデオ、ゲームなど、複数のクリエイティブ領域をカバーする多機能生成AI。"
+          "summary": "OpenAIの動画生成AI。Web/App/APIの段階的なサービス終了が告知された。"
         }
       ]
     }
   ],
   "newToolsToday": [
     {
-      "name": "Lovable",
-      "summary": "プロンプトからアプリやWebサイトを迅速に構築できる開発プラットフォーム。内部ツール作成にも対応。",
+      "name": "Claude Code",
+      "summary": "Anthropicが提供するコーディング支援AI。新機能「Claude Duet」は自律的な作業エージェントとして機能。",
       "category": "development",
-      "price": "有料プランあり",
-      "discoveredAt": "2024-05-21T10:00:00Z",
+      "price": "有料プランが必要",
+      "discoveredAt": "2023-10-27T10:00:00Z",
       "isChallenging": true,
       "challengingTool": "Replit Agent"
     }
@@ -116,9 +107,9 @@
   "alerts": [
     {
       "alertType": "challenger",
-      "newTool": "Lovable",
+      "newTool": "Claude Code",
       "existingTool": "Replit Agent",
-      "message": "下克上の兆し：新星Lovableが、プロンプトベースの高速開発でReplit Agentの地位を脅かす可能性。"
+      "message": "下克上の兆し：Claude Codeが自律エージェント機能でReplit Agentの地位を脅かす可能性。"
     }
   ]
 }
