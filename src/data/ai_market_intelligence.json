@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-04T10:23:59.659233+09:00",
-  "aiJudgment": "開発市場ではClaudeが新エージェントで攻勢。クリエイティブではSora終了でMidjourney独走。多機能化も進む。",
+  "updatedAt": "2026-12-05T17:16:57.893215+09:00",
+  "aiJudgment": "開発では特化型、生産性では多機能型が優勢。Soraのサービス終了は動画生成市場に大きな変動をもたらし、既存ツールの淘汰も進む。",
   "segments": [
     {
       "id": "development",
       "label": "開発",
       "icon": "code",
       "winner": {
-        "name": "Claude Code",
+        "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "「Claude Duet」の発表は、単なるコード生成を超え、自律的に作業を進めるエージェント機能への進化を示唆。開発のパラダイムを変える可能性を秘めており、今月の注目度で他を圧倒した。",
+      "reason": "Replit Agentはチャットベースでのアプリ構築に特化し、具体的な開発タスクを強力に支援する。Claude Duetも有望だが、より汎用的なエージェントであり、専門性でReplitが優る。",
       "tools": [
+        {
+          "id": "replit-agent",
+          "name": "Replit Agent",
+          "price": "有料プランあり",
+          "newFeature": "チャットによるAIアプリビルダー",
+          "rating": 5,
+          "badge": "AI's Choice",
+          "summary": "チャットを通じてアプリを構築するAIコーディングエージェント。開発者や創業者向け。"
+        },
         {
           "id": "claude-code",
           "name": "Claude Code",
           "price": "有料プランが必要",
-          "newFeature": "新機能「Claude Duet」が発表",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "Anthropicのコーディング支援AI。思考パートナーとして大規模な開発を支援。"
-        },
-        {
-          "id": "replit-agent",
-          "name": "Replit Agent",
-          "price": "要確認",
-          "newFeature": "チャットによるアプリ構築エージェント",
-          "rating": 5,
+          "newFeature": "プロアクティブエージェントClaude Duet",
+          "rating": 4,
           "badge": null,
-          "summary": "チャットでアプリを構築できるAIコーディングエージェント。開発プロセスを自動化。"
+          "summary": "思考のパートナーとして大規模な課題解決を支援。新機能Duetはプロアクティブエージェント。"
         }
       ]
     },
@@ -40,25 +40,25 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成からウェブサイト構築、ゲームや動画生成まで、単一ツールで幅広い業務をカバー。Manus 2.0へのアップデートで機能が大幅に拡充され、他の追随を許さない汎用性を獲得した。",
+      "reason": "Manusはスライド作成、ウェブサイト構築など具体的な事務タスクを幅広くカバーし、新バージョン2.0でさらに機能を拡充。汎用性と専門性を両立し、即戦力として評価が高い。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "要確認",
-          "newFeature": "Manus 2.0発表、ゲーム・動画生成機能追加",
-          "rating": 4,
+          "price": "有料プランあり",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成追加",
+          "rating": 5,
           "badge": "AI's Choice",
           "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。Slack連携も可能。"
         },
         {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "不明",
-          "newFeature": "情報なし（トラッカーのみ検出）",
-          "rating": 1,
+          "id": "claude-code",
+          "name": "Claude Code",
+          "price": "有料プランが必要",
+          "newFeature": "プロアクティブエージェントClaude Duet",
+          "rating": 4,
           "badge": null,
-          "summary": "詳細不明のツール。公式サイトからはトラッキングピクセルのみが検出された。"
+          "summary": "思考のパートナーとして大規模な課題解決を支援。新機能Duetはプロアクティブエージェント。"
         }
       ]
     },
@@ -70,46 +70,47 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合のSoraがサービス終了を発表した一方、Midjourneyは壮大なビジョンと共に複数の新プロジェクト計画を発表。市場での支配的地位をさらに固める動きを見せている。",
+      "reason": "Midjourneyは画像生成の品質で他を圧倒し、クリエイティブ分野のリーダーであり続ける。Soraのサービス終了により、その地位はさらに盤石になった。Manusも多機能だが専門性で劣る。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プラン",
-          "newFeature": "新プロジェクトを複数計画中",
+          "price": "有料",
+          "newFeature": "新プロジェクトを複数準備中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。芸術的な表現力に定評がある。"
+          "summary": "世界で最も美しいAIモデルを構築する研究所。高品質な画像生成で知られる。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成追加",
+          "rating": 4,
+          "badge": null,
+          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。クリエイティブ機能も強化。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "2026年にサービス完全終了を発表",
+          "newFeature": "2026年9月24日にAPIサービス終了",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。Web/App/APIの段階的なサービス終了が告知された。"
+          "summary": "OpenAIの動画生成AI。2026年にWeb、アプリ、APIの全サービスが終了した。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "不明",
+          "newFeature": "サービスアクセス不可",
+          "rating": 1,
+          "badge": null,
+          "summary": "公式サイトがトラッカーにリダイレクトされ、現在サービス利用不可の状態。"
         }
       ]
     }
   ],
-  "newToolsToday": [
-    {
-      "name": "Claude Code",
-      "summary": "Anthropicが提供するコーディング支援AI。新機能「Claude Duet」は自律的な作業エージェントとして機能。",
-      "category": "development",
-      "price": "有料プランが必要",
-      "discoveredAt": "2023-10-27T10:00:00Z",
-      "isChallenging": true,
-      "challengingTool": "Replit Agent"
-    }
-  ],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Claude Code",
-      "existingTool": "Replit Agent",
-      "message": "下克上の兆し：Claude Codeが自律エージェント機能でReplit Agentの地位を脅かす可能性。"
-    }
-  ]
+  "newToolsToday": [],
+  "alerts": []
 }
