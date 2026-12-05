@@ -29,6 +29,7 @@ const TOOL_LINKS = [
   { href: "/ai-tools-comparison", label: "AIツール比較" },
   { href: "/ai-image-comparison", label: "AI画像生成比較" },
   { href: "/tools", label: "ツール一覧" },
+  { href: "/articles", label: "記事一覧" },
   { href: "/ai-fukugyou", label: "AI副業ガイド" },
   { href: "/ai-blog-automation", label: "AIブログ自動化ツール" },
   { href: "/chatgpt-prompt-guide", label: "プロンプト集" },
@@ -37,6 +38,9 @@ const TOOL_LINKS = [
   { href: "/ai-shikaku-guide", label: "AI資格・検定比較ガイド" },
   { href: "/ai-side-job", label: "AIを使った副業5選" },
   { href: "/ai-job-loss-guide", label: "AIと仕事の将来ガイド" },
+  { href: "/chatgpt-plus-claude-pro-gemini-advanced-hikaku", label: "ChatGPT Plus・Claude Pro・Gemini Advanced比較" },
+  { href: "/notion-ai-vs-chatgpt", label: "Notion AI vs ChatGPT" },
+  { href: "/perplexity-vs-google-kensaku", label: "Perplexity vs Google検索" },
 ];
 
 const SECURITY_LINKS = [

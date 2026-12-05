@@ -149,7 +149,7 @@ export default function RootLayout({
                 },
                 description: "TechCrunch・VentureBeat・Wiredなど海外100媒体から最新AIニュースを日本語でお届け",
                 publishingPrinciples: "https://ai-news-site-wheat.vercel.app/about",
-                sameAs: [],
+                sameAs: ["https://x.com/Ryokox70"],
               },
             ]),
           }}

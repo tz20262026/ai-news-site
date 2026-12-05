@@ -40,6 +40,9 @@ AI News Japan は、海外AI媒体のニュースを日本語で毎日配信し�
 - [AIノーコードツールガイド](https://ai-news-site-wheat.vercel.app/ai-nocode-guide): コードを書かずにAIを使う方法。
 - [無料AIツール完全ガイド](https://ai-news-site-wheat.vercel.app/ai-tools-guide): 無料で使えるAIツール15選。
 - [主要AIツール徹底比較](https://ai-news-site-wheat.vercel.app/ai-tools-comparison): 主要AIツールの横断比較。
+- [ChatGPT Plus vs Claude Pro vs Gemini Advanced比較](https://ai-news-site-wheat.vercel.app/chatgpt-plus-claude-pro-gemini-advanced-hikaku): 月額$20前後の3大AI有料プランを料金・コンテキスト長・得意分野・用途別おすすめで比較。
+- [Notion AI vs ChatGPT比較](https://ai-news-site-wheat.vercel.app/notion-ai-vs-chatgpt): メモ・タスク管理での使い分けを軸に、料金プランとできることの違いを比較。
+- [Perplexity vs Google検索比較](https://ai-news-site-wheat.vercel.app/perplexity-vs-google-kensaku): AI検索Perplexityと従来のGoogle検索の違いを引用付き回答・リアルタイム検索・無料有料プランの観点で比較。
 - [Sora 2完全ガイド](https://ai-news-site-wheat.vercel.app/sora-guide): OpenAIの動画生成AIの使い方・料金・無料枠。
 - [ChatGPT Atlas完全ガイド](https://ai-news-site-wheat.vercel.app/chatgpt-atlas-guide): OpenAI製ブラウザの使い方と機能。
 - [Midjourney完全ガイド](https://ai-news-site-wheat.vercel.app/midjourney-guide): 画像生成AIの使い方・料金・無料プランの有無。
