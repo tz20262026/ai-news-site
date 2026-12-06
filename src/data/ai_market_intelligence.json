@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T17:16:57.893215+09:00",
-  "aiJudgment": "開発では特化型、生産性では多機能型が優勢。Soraのサービス終了は動画生成市場に大きな変動をもたらし、既存ツールの淘汰も進む。",
+  "updatedAt": "2026-12-06T17:01:25.822506+09:00",
+  "aiJudgment": "開発分野ではReplitが安定。Manus 2.0が多機能化で存在感を増し、Soraの終了でMidjourneyの地位が盤石に。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,34 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "Replit Agentはチャットベースでのアプリ構築に特化し、具体的な開発タスクを強力に支援する。Claude Duetも有望だが、より汎用的なエージェントであり、専門性でReplitが優る。",
+      "reason": "チャットベースでのアプリ開発という明確な価値提案と製品情報が評価された。競合が情報不足やアクセス不可の中、安定した存在感を示している。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "有料プランあり",
-          "newFeature": "チャットによるAIアプリビルダー",
+          "price": "要確認",
+          "newFeature": "チャットでアプリを構築するAIエージェント",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットを通じてアプリを構築するAIコーディングエージェント。開発者や創業者向け。"
+          "summary": "チャットを通じてアプリやウェブサイトを構築できるAIコーディングエージェント。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "有料プランが必要",
-          "newFeature": "プロアクティブエージェントClaude Duet",
+          "price": "要確認",
+          "newFeature": "最新の更新情報なし",
           "rating": 4,
           "badge": null,
-          "summary": "思考のパートナーとして大規模な課題解決を支援。新機能Duetはプロアクティブエージェント。"
+          "summary": "Anthropic社のコーディング特化AI。現在、新規情報は確認できず。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "要確認",
+          "newFeature": "サイトアクセス不可のため不明",
+          "rating": 1,
+          "badge": null,
+          "summary": "開発者向けAIツールと推測されるが、現在サイトにアクセスできない状態。"
         }
       ]
     },
@@ -40,25 +49,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "Manusはスライド作成、ウェブサイト構築など具体的な事務タスクを幅広くカバーし、新バージョン2.0でさらに機能を拡充。汎用性と専門性を両立し、即戦力として評価が高い。",
+      "reason": "「Manus 2.0」を発表し、ゲームや動画生成など機能を大幅拡充。多岐にわたる業務を一つのツールで完結させる統合的な能力が際立っている。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "Manus 2.0発表、ゲーム・動画生成追加",
+          "price": "要確認",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成機能追加",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。Slack連携も可能。"
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "有料プランが必要",
-          "newFeature": "プロアクティブエージェントClaude Duet",
-          "rating": 4,
-          "badge": null,
-          "summary": "思考のパートナーとして大規模な課題解決を支援。新機能Duetはプロアクティブエージェント。"
+          "summary": "スライド、ウェブサイト、ゲーム、動画等を生成する多機能AIアシスタント。"
         }
       ]
     },
@@ -70,43 +70,25 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "Midjourneyは画像生成の品質で他を圧倒し、クリエイティブ分野のリーダーであり続ける。Soraのサービス終了により、その地位はさらに盤石になった。Manusも多機能だが専門性で劣る。",
+      "reason": "高品質な画像生成で市場をリードし続け、新プロジェクトへの期待も高い。競合Soraのサービス終了発表により、その地位はより盤石になった。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料",
-          "newFeature": "新プロジェクトを複数準備中",
+          "price": "要確認",
+          "newFeature": "複数テーマで新プロジェクトを準備中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを構築する研究所。高品質な画像生成で知られる。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "Manus 2.0発表、ゲーム・動画生成追加",
-          "rating": 4,
-          "badge": null,
-          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。クリエイティブ機能も強化。"
+          "summary": "世界最高峰と評される品質を誇る、クリエイティブな画像生成AI。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "2026年9月24日にAPIサービス終了",
+          "newFeature": "2026年にサービス終了予定",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。2026年にWeb、アプリ、APIの全サービスが終了した。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "不明",
-          "newFeature": "サービスアクセス不可",
-          "rating": 1,
-          "badge": null,
-          "summary": "公式サイトがトラッカーにリダイレクトされ、現在サービス利用不可の状態。"
+          "summary": "OpenAIの動画生成AI。Web/アプリ/APIの段階的なサービス終了が発表された。"
         }
       ]
     }
