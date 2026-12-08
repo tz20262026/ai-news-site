@@ -169,17 +169,6 @@ const items = [
     color: "#0ea5e9",
   },
   {
-    // 2026-08-19追加・成果報酬45,000円・即時提携
-    href: "https://px.a8.net/svt/ejp?a8mat=4BA9H7+8YP1QQ+5L4K+5Z6WY",
-    badge: "📄 AI翻訳・要約",
-    badgeColor: "#7c3aed",
-    title: "Languise",
-    tagline: "特許・論文・技術資料をレイアウトそのまま翻訳",
-    desc: "海外の最新AI論文や技術資料をレイアウト崩れなく翻訳・要約・解説。一次情報を素早くキャッチしたい研究者・エンジニア向け。",
-    cta: "無料トライアルを試す →",
-    color: "#7c3aed",
-  },
-  {
     // 2026-08-19追加・成果報酬17,088円・即時提携
     href: "https://px.a8.net/svt/ejp?a8mat=4BA9H7+8P642A+5UMS+5YZ75",
     badge: "🖼️ AIスライド生成",
@@ -226,10 +215,6 @@ export default function AffiliateSectionAiNews() {
             <a href="https://px.a8.net/svt/ejp?a8mat=4BA9H7+8Y3M4Y+3VAG+5YRHE" rel="nofollow sponsored noopener" target="_blank"
                className="flex-1 text-center text-xs font-bold py-3 px-4 rounded-xl bg-amber-500 text-slate-900 hover:bg-amber-400 transition-colors">
               📈 SocialDogを無料で使ってみる →
-            </a>
-            <a href="https://px.a8.net/svt/ejp?a8mat=4BA9H7+8YP1QQ+5L4K+5Z6WY" rel="nofollow sponsored noopener" target="_blank"
-               className="flex-1 text-center text-xs font-bold py-3 px-4 rounded-xl border border-amber-500/50 text-amber-400 hover:bg-amber-500/10 transition-colors">
-              📄 Languiseを無料で試す →
             </a>
           </div>
         </div>
