@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T20:10:39.902281+09:00",
-  "aiJudgment": "開発では特化型、クリエイティブでは既存強者が優位。Soraのサービス終了が市場に衝撃を与え、多機能AIの挑戦が続く。",
+  "updatedAt": "2026-12-09T20:53:32.670635+09:00",
+  "aiJudgment": "開発はReplitがリードを固め、多機能AIのManusが挑戦。Soraのサービス終了という大きな変動があったが、クリエイティブはMidjourneyが王座を維持。",
   "segments": [
     {
       "id": "development",
@@ -10,34 +10,16 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットベースでのアプリ構築という革新的なアプローチと明確な製品提供により、開発体験を根本から変えるポテンシャルを持つため。",
+      "reason": "チャットでアプリを構築するという明確な強みを持つ。開発プロセス全体をカバーする能力を示し、他の追随を許さないポジションを確立したため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要問い合わせ",
-          "newFeature": "チャットによるアプリ構築機能",
+          "price": "要確認",
+          "newFeature": "チャットを通じたアプリ構築機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャット形式で対話しながらアプリケーションを構築できるAIコーディングエージェント。"
-        },
-        {
-          "id": "manus-dev",
-          "name": "Manus",
-          "price": "Pricingページあり",
-          "newFeature": "ゲーム作成機能、ウェブサイト構築機能",
-          "rating": 4,
-          "badge": null,
-          "summary": "ウェブサイトやゲーム作成も可能な、インテリジェンス重視の多機能AIプラットフォーム。"
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "情報なし（セキュリティ検証ページ）",
-          "rating": 2,
-          "badge": null,
-          "summary": "Anthropicが提供するコーディング向けAI。現在アクセスにセキュリティ検証が必要。"
+          "summary": "チャットでアプリを構築するAIコーディングアシスタント。開発を対話形式で完結。"
         }
       ]
     },
@@ -49,16 +31,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合が不在の中、スライド作成などの事務作業を自動化する機能を持ち、この分野での明確な選択肢となっているため。",
+      "reason": "スライドやサイト制作に加え、ゲームや動画生成機能も追加。一つのツールで幅広い事務・企画タスクをカバーできる汎用性の高さが評価された。",
       "tools": [
         {
           "id": "manus-prod",
           "name": "Manus",
-          "price": "Pricingページあり",
-          "newFeature": "AIによるスライド作成機能",
+          "price": "要確認",
+          "newFeature": "ゲーム・動画の新規生成機能を追加",
           "rating": 4,
           "badge": "AI's Choice",
-          "summary": "インテリジェンスを重視し、スライド作成など定型的な事務作業を効率化する多機能AI。"
+          "summary": "スライド、ウェブ、ゲーム、動画などを生成する多機能AIアシスタント。"
         }
       ]
     },
@@ -70,55 +52,45 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "高品質な画像生成で圧倒的な地位を確立。動画生成AI「Sora」のサービス終了により、クリエイティブ分野での安定性と信頼性が際立ったため。",
+      "reason": "Soraがサービス終了する中、画像生成の品質で他を圧倒。専門性の高いクリエイティブ分野において、その地位を揺るぎないものにしている。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プラン",
-          "newFeature": "新規プロジェクトを複数計画中",
+          "price": "有料プランあり",
+          "newFeature": "複数の新プロジェクトを順次公開予定",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを目指す、高品質な画像生成AI。芸術的な表現に強み。"
+          "summary": "世界最高峰と評されるAI画像生成モデル。圧倒的なクオリティが特徴。"
         },
         {
           "id": "manus-creative",
           "name": "Manus",
-          "price": "Pricingページあり",
-          "newFeature": "ビデオ作成、音楽生成機能が新登場",
+          "price": "要確認",
+          "newFeature": "ゲーム・動画の新規生成機能を追加",
           "rating": 4,
           "badge": null,
-          "summary": "デザイン、画像、音楽、ビデオまで幅広くカバーするオールインワンクリエイティブAI。"
+          "summary": "デザイン、画像、音楽、動画など幅広いクリエイティブタスクに対応。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "サービス終了（2026年予定）",
+          "newFeature": "サービス終了・データエクスポート推奨",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。2026年にサービス終了が発表され、データ移行が推奨される。"
+          "summary": "OpenAIの動画生成AI。サービスは終了し、データエクスポートが必要。"
         }
       ]
     }
   ],
-  "newToolsToday": [
-    {
-      "name": "Claude Code",
-      "summary": "Anthropicが提供するコーディング特化AI。現在、アクセスにはセキュリティ検証が必要な状態。",
-      "category": "development",
-      "price": "不明",
-      "discoveredAt": "2024-05-21T12:00:00Z",
-      "isChallenging": false,
-      "challengingTool": null
-    }
-  ],
+  "newToolsToday": [],
   "alerts": [
     {
       "alertType": "challenger",
       "newTool": "Manus",
-      "existingTool": "Replit",
-      "message": "下克上の兆し：多機能AIのManusが、開発プラットフォームのReplitに対し、公式サイトで直接的な比較を提示。"
+      "existingTool": "Replit Agent",
+      "message": "下克上の兆し：多機能AIのManusが、比較ページを公開し開発ツールReplit Agentに挑戦。"
     }
   ]
 }
