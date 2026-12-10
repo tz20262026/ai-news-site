@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T20:53:32.670635+09:00",
-  "aiJudgment": "開発はReplitがリードを固め、多機能AIのManusが挑戦。Soraのサービス終了という大きな変動があったが、クリエイティブはMidjourneyが王座を維持。",
+  "updatedAt": "2026-12-10T23:46:55.714624+09:00",
+  "aiJudgment": "開発分野ではReplit Agentの自動化が進化。多機能型Manusも追随。クリエイティブはMidjourneyが王座を維持する一方、Soraのサービス終了が発表された。",
   "segments": [
     {
       "id": "development",
@@ -10,16 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでアプリを構築するという明確な強みを持つ。開発プロセス全体をカバーする能力を示し、他の追随を許さないポジションを確立したため。",
+      "reason": "チャットでアプリを構築し、自己テストと修正まで行う。高度な思考モデルも搭載し、専門的な開発タスクにも対応可能。実用性が極めて高いと判断。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要確認",
-          "newFeature": "チャットを通じたアプリ構築機能",
+          "price": "Not specified",
+          "newFeature": "自己テスト・修正機能、高度な思考モデル",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリを構築するAIコーディングアシスタント。開発を対話形式で完結。"
+          "summary": "チャットでアプリやサイトを構築。エンジニアチームのように動作するAIエージェント。"
+        },
+        {
+          "id": "manus-dev",
+          "name": "Manus",
+          "price": "Pricing page exists",
+          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
+          "rating": 4,
+          "badge": null,
+          "summary": "ウェブサイト構築やゲーム作成など、開発関連の機能も備える多機能AI。"
         }
       ]
     },
@@ -31,16 +40,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライドやサイト制作に加え、ゲームや動画生成機能も追加。一つのツールで幅広い事務・企画タスクをカバーできる汎用性の高さが評価された。",
+      "reason": "スライド作成からウェブサイト構築まで、幅広い事務・制作タスクを単一ツールでカバー。多機能性とSlack連携などの拡張性が業務効率化に大きく貢献する。",
       "tools": [
         {
           "id": "manus-prod",
           "name": "Manus",
-          "price": "要確認",
-          "newFeature": "ゲーム・動画の新規生成機能を追加",
+          "price": "Pricing page exists",
+          "newFeature": "Slack連携、スライド・ウェブサイト作成",
           "rating": 4,
           "badge": "AI's Choice",
-          "summary": "スライド、ウェブ、ゲーム、動画などを生成する多機能AIアシスタント。"
+          "summary": "スライド、ウェブサイト、デザイン等を生成可能。幅広い業務をAIで自動化。"
         }
       ]
     },
@@ -52,45 +61,38 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "Soraがサービス終了する中、画像生成の品質で他を圧倒。専門性の高いクリエイティブ分野において、その地位を揺るぎないものにしている。",
+      "reason": "世界最高峰の品質を誇る画像生成AIとしての地位は揺るぎない。今後のプロジェクトにも期待が高まり、クリエイティブ分野での影響力は依然として絶大。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プランあり",
-          "newFeature": "複数の新プロジェクトを順次公開予定",
+          "price": "Not specified",
+          "newFeature": "新規プロジェクトを複数テーマで準備中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界最高峰と評されるAI画像生成モデル。圧倒的なクオリティが特徴。"
+          "summary": "世界で最も美しいAIモデルを構築する研究所。高品質な画像生成で知られる。"
         },
         {
           "id": "manus-creative",
           "name": "Manus",
-          "price": "要確認",
-          "newFeature": "ゲーム・動画の新規生成機能を追加",
+          "price": "Pricing page exists",
+          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
           "rating": 4,
           "badge": null,
-          "summary": "デザイン、画像、音楽、動画など幅広いクリエイティブタスクに対応。"
+          "summary": "デザイン、画像、音楽、ビデオなど多彩なクリエイティブ生成に対応したAI。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "サービス終了・データエクスポート推奨",
+          "price": "Discontinued",
+          "newFeature": "サービス終了（2026年）",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。サービスは終了し、データエクスポートが必要。"
+          "summary": "OpenAIによるビデオ生成AI。2026年にサービス終了が告知された。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Manus",
-      "existingTool": "Replit Agent",
-      "message": "下克上の兆し：多機能AIのManusが、比較ページを公開し開発ツールReplit Agentに挑戦。"
-    }
-  ]
+  "alerts": []
 }
