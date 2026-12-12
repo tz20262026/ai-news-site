@@ -23,6 +23,7 @@ import ReadingProgress from "@/components/ReadingProgress";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import ArticleAffiliateBanner from "@/components/ArticleAffiliateBanner";
 import ArticleGuideLinks from "@/components/ArticleGuideLinks";
+import AdUnit from "@/components/AdUnit";
 
 export const revalidate = 3600;
 
@@ -143,6 +144,8 @@ export default async function ArticlePage({ params }: Props) {
           <img
             src={getArticleImageUrl(article)}
             alt={article.title}
+            width={800}
+            height={420}
             loading="eager"
             decoding="async"
             // 2026-10-14 追加: 記事詳細のアイキャッチはLCP候補画像のため優先読込を明示(Core Web Vitals改善)
@@ -251,6 +254,11 @@ export default async function ArticlePage({ params }: Props) {
             )}
           </div>
 
+          {/* 広告（本文直後・AdSense） */}
+          <div className="my-8 pt-6 border-t border-gray-100 dark:border-gray-700/60">
+            <AdUnit slot="2345678901" />
+          </div>
+
           {/* 関連ガイドページへの内部リンク */}
           <ArticleGuideLinks tags={article.tags} />
 
@@ -298,6 +306,8 @@ export default async function ArticlePage({ params }: Props) {
                     <img
                       src={getArticleImageUrl(r)}
                       alt={`${r.title}のサムネイル画像`}
+                      width={400}
+                      height={240}
                       loading="lazy"
                       decoding="async"
                       className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
@@ -323,6 +333,11 @@ export default async function ArticlePage({ params }: Props) {
           </div>
         </div>
       )}
+
+      {/* 広告（関連記事の後・AdSense） */}
+      <div className="mt-10 pt-6 border-t border-gray-100 dark:border-gray-700/60">
+        <AdUnit slot="2345678902" />
+      </div>
 
       {/* ニュースレター登録（関連記事の後） */}
       <div className="mt-10">

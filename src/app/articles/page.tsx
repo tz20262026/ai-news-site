@@ -12,6 +12,7 @@ import {
 } from "@/lib/articles";
 import { getAllArticles, adaptMicroCMSArticle } from "@/lib/microcms";
 import NewsletterSignup from "@/components/NewsletterSignup";
+import AdUnit from "@/components/AdUnit";
 
 const BASE_URL = "https://ai-news-site-wheat.vercel.app";
 // 1ページあたりの表示件数。全記事（500件超）を一度に出すとHTMLが肥大化するため分割する。
@@ -150,6 +151,8 @@ export default async function ArticlesIndexPage({ searchParams }: Props) {
               <img
                 src={getArticleImageUrl(article)}
                 alt={article.title}
+                width={400}
+                height={240}
                 loading="lazy"
                 decoding="async"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
@@ -190,6 +193,8 @@ export default async function ArticlesIndexPage({ searchParams }: Props) {
           </Link>
         ))}
       </div>
+
+      <div className="my-8"><AdUnit slot="3456789011" /></div>
 
       {/* ページネーション */}
       {totalPages > 1 && (

@@ -8,6 +8,7 @@ import {
   type Article,
 } from "@/lib/articles";
 import NewsletterSignup from "@/components/NewsletterSignup";
+import AdUnit from "@/components/AdUnit";
 
 type Props = { params: Promise<{ tag: string }> };
 
@@ -135,6 +136,8 @@ export default async function TagPage({ params }: Props) {
               <img
                 src={getArticleImageUrl(article)}
                 alt={article.title}
+                width={400}
+                height={160}
                 loading="lazy"
                 decoding="async"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500"
@@ -175,6 +178,9 @@ export default async function TagPage({ params }: Props) {
           </Link>
         ))}
       </div>
+
+      {/* 広告ユニット */}
+      <div className="my-8"><AdUnit slot="4567890123" /></div>
 
       {/* 表示上限を超えた場合の続き導線 */}
       {hasMore && (

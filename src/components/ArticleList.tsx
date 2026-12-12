@@ -8,6 +8,7 @@ import { getArticleImageUrl, getReadTime, getRelativeTime, isNew } from "@/lib/a
 import {
   Zap, Palette, Brain, TrendingUp, Cpu, Scale, Code2, Lightbulb, LayoutGrid,
 } from "lucide-react";
+import AdUnit from "@/components/AdUnit";
 // ── カテゴリー定義 ──────────────────────────────────────────
 const CATEGORIES = [
   {
@@ -219,6 +220,8 @@ export default function ArticleList({ articles }: { articles: Article[] }) {
             <img
               src={getArticleImageUrl(featured)}
               alt={featured.title}
+              width={800}
+              height={420}
               loading="eager"
               decoding="async"
               // 2026-10-14 追加: LCP候補画像のためブラウザに優先読込を明示(Core Web Vitals改善)
@@ -281,6 +284,8 @@ export default function ArticleList({ articles }: { articles: Article[] }) {
         </Link>
       )}
 
+      <div className="my-6"><AdUnit slot="3456789012" /></div>
+
       {/* 記事グリッド */}
       <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5" id="article-grid">
         {rest.map((article, i) => (
@@ -295,6 +300,8 @@ export default function ArticleList({ articles }: { articles: Article[] }) {
                 <img
                   src={getArticleImageUrl(article)}
                   alt={article.title}
+                  width={400}
+                  height={240}
                   loading="lazy"
                   decoding="async"
                   className="absolute inset-0 w-full h-full object-cover article-image group-hover:scale-[1.04] transition-transform duration-500"
@@ -346,6 +353,9 @@ export default function ArticleList({ articles }: { articles: Article[] }) {
                 </p>
               </div>
             </Link>
+            {i === 9 && (
+              <div className="sm:col-span-2 xl:col-span-3 my-2"><AdUnit slot="3456789013" /></div>
+            )}
           </React.Fragment>
         ))}
       </div>
