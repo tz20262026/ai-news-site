@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T20:53:58.411663+09:00",
-  "aiJudgment": "開発ツールは自律エージェント化、多機能ツールは領域を越えて万能化。専門性と汎用性の両軸でAI市場の進化が加速している。",
+  "updatedAt": "2026-12-17T15:25:38.137482+09:00",
+  "aiJudgment": "開発分野はReplit Agentが実用性でリード。クリエイティブはMidjourneyが競合撤退で独走。市場は専門特化型ツールの優位性が際立つ。",
   "segments": [
     {
       "id": "development",
@@ -10,16 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでアプリを構築し、自己テストと修正まで行う高度な機能を提供。Web検索で最新情報も反映し、実用的なアプリ開発を強力に支援するため。",
+      "reason": "チャット経由でのアプリ構築、自己テスト・修正ループ、高度な思考モデルなど、本番環境を見据えた開発機能が充実。非開発者でも利用可能な手軽さと高機能性を両立している点を高く評価。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要問い合わせ",
-          "newFeature": "自動Web検索、高度な思考モード",
+          "price": "不明",
+          "newFeature": "高度な思考と高出力モデルの有効化",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築。コーディング不要のAIエージェント。"
+          "summary": "チャットでアプリやサイトを構築するAIエージェント。コーディング不要で、自己テスト機能も搭載。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "Pricingページあり",
+          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
+          "rating": 4,
+          "badge": null,
+          "summary": "スライド、ウェブサイト、ゲーム、ビデオなど多岐にわたる制作が可能なインテリジェントAIツール。"
         }
       ]
     },
@@ -28,21 +37,11 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "Manus",
+        "name": "該当なし",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成からゲーム・ビデオ制作まで、幅広い業務をカバーする多機能性が魅力。新機能も追加され、多様なビジネスニーズにワンストップで応えるため。",
-      "tools": [
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "要問い合わせ",
-          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、ゲーム等を生成する多機能AIアシスタント。"
-        }
-      ]
+      "reason": "今月、このカテゴリで特筆すべきアップデートや新規参入ツールは観測されませんでした。",
+      "tools": []
     },
     {
       "id": "creative",
@@ -52,29 +51,46 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "「世界で最も美しいAIモデル」を標榜し、高品質な画像生成で市場をリード。今後のプロジェクト展開にも期待が持てるため、クリエイティブ分野の筆頭と評価。",
+      "reason": "競合のSoraがサービス終了を発表した一方、Midjourneyは今後の野心的なプロジェクト展開を予告。画像生成AIの分野で、その地位をより強固なものにしている。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "要問い合わせ",
-          "newFeature": "新プロジェクトを順次公開予定",
+          "price": "不明",
+          "newFeature": "今後数ヶ月で新プロジェクトを公開予定",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを謳う研究所による画像生成AI。"
+          "summary": "世界で最も美しいAIモデルを構築する研究所。人間の精神を増幅するインフラを探求している。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "要問い合わせ",
-          "newFeature": "情報更新なし（アクセス不可）",
-          "rating": 4,
+          "price": "サービス終了",
+          "newFeature": "サービス終了、データエクスポート推奨",
+          "rating": 1,
           "badge": null,
-          "summary": "OpenAIが開発した高品質なテキストからのビデオ生成AIモデル。"
+          "summary": "OpenAIの動画生成AI。Web、アプリ、APIのサービスが2026年に終了予定。"
         }
       ]
     }
   ],
-  "newToolsToday": [],
-  "alerts": []
+  "newToolsToday": [
+    {
+      "name": "Lovable",
+      "summary": "公式サイトは機能不全だが、Manusが競合として挙げており、開発・クリエイティブ系ツールと推測される。",
+      "category": "development",
+      "price": "不明",
+      "discoveredAt": "2024-07-23T10:00:00Z",
+      "isChallenging": true,
+      "challengingTool": "Manus"
+    }
+  ],
+  "alerts": [
+    {
+      "alertType": "challenger",
+      "newTool": "Lovable",
+      "existingTool": "Manus",
+      "message": "下克上の兆し：LovableがManusを超える可能性（競合として名指しされており注視が必要）"
+    }
+  ]
 }
