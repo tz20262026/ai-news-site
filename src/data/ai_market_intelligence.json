@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T15:25:38.137482+09:00",
-  "aiJudgment": "開発分野はReplit Agentが実用性でリード。クリエイティブはMidjourneyが競合撤退で独走。市場は専門特化型ツールの優位性が際立つ。",
+  "updatedAt": "2026-12-18T14:48:10.099966+09:00",
+  "aiJudgment": "開発AI市場はReplit Agentがリードするも、Manusや新規参入組の猛追で激化。クリエイティブ分野ではSoraのサービス終了が波紋を呼ぶ。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャット経由でのアプリ構築、自己テスト・修正ループ、高度な思考モデルなど、本番環境を見据えた開発機能が充実。非開発者でも利用可能な手軽さと高機能性を両立している点を高く評価。",
+      "reason": "チャットで本番環境向けアプリを構築し、自己テストまで行う実用性の高さで他を圧倒。単なるコード生成を超えた開発パートナーとして評価した。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "不明",
-          "newFeature": "高度な思考と高出力モデルの有効化",
+          "price": "要問合せ",
+          "newFeature": "チャットでアプリ構築、自動テスト機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築するAIエージェント。コーディング不要で、自己テスト機能も搭載。"
+          "summary": "チャットで本番環境対応のアプリを構築・改良できるAIエンジニアリングチーム。"
         },
         {
           "id": "manus",
           "name": "Manus",
-          "price": "Pricingページあり",
-          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
+          "price": "一部無料/有料プラン",
+          "newFeature": "Manus 2.0発表、Webサイト構築機能強化",
           "rating": 4,
           "badge": null,
-          "summary": "スライド、ウェブサイト、ゲーム、ビデオなど多岐にわたる制作が可能なインテリジェントAIツール。"
+          "summary": "Webサイト、スライド、ゲームまで幅広く生成するインテリジェントAIエージェント。"
         }
       ]
     },
@@ -37,11 +37,21 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "該当なし",
+        "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "今月、このカテゴリで特筆すべきアップデートや新規参入ツールは観測されませんでした。",
-      "tools": []
+      "reason": "多くのツールが特定機能に特化する中、Manusはスライド作成からSlack連携まで、日常業務に直接役立つ多様な機能を統合。汎用性の高さが光る。",
+      "tools": [
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "一部無料/有料プラン",
+          "newFeature": "Manus 2.0発表、スライド作成機能搭載",
+          "rating": 4,
+          "badge": "AI's Choice",
+          "summary": "スライド作成やSlack連携など、多様なタスクを自動化し事務効率を向上させる。"
+        }
+      ]
     },
     {
       "id": "creative",
@@ -51,36 +61,54 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合のSoraがサービス終了を発表した一方、Midjourneyは今後の野心的なプロジェクト展開を予告。画像生成AIの分野で、その地位をより強固なものにしている。",
+      "reason": "新機能の発表はないものの、生成される画像の圧倒的な美的品質は依然として他を寄せ付けない。クリエイティブ分野の品質基準であり続けている。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "不明",
-          "newFeature": "今後数ヶ月で新プロジェクトを公開予定",
-          "rating": 5,
+          "price": "有料プランのみ",
+          "newFeature": "今後のプロジェクトテーマを発表",
+          "rating": 4,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを構築する研究所。人間の精神を増幅するインフラを探求している。"
+          "summary": "世界で最も美しいAIモデルを標榜する、高品質な画像生成AIのパイオニア。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "一部無料/有料プラン",
+          "newFeature": "ゲーム・動画・音楽の生成機能を追加",
+          "rating": 4,
+          "badge": null,
+          "summary": "デザイン、動画、音楽、ゲームなど、多様なクリエイティブコンテンツを生成可能。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "サービス終了、データエクスポート推奨",
+          "price": "提供終了",
+          "newFeature": "サービス提供終了（Web/API共に）",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。Web、アプリ、APIのサービスが2026年に終了予定。"
+          "summary": "OpenAIの動画生成AI。2026年にWebアプリとAPIのサービスを終了した。"
         }
       ]
     }
   ],
   "newToolsToday": [
     {
-      "name": "Lovable",
-      "summary": "公式サイトは機能不全だが、Manusが競合として挙げており、開発・クリエイティブ系ツールと推測される。",
+      "name": "Claude Code",
+      "summary": "Anthropicが提供するコーディング支援AI。Claudeの技術を基盤とした開発ツールと推測される。",
       "category": "development",
       "price": "不明",
-      "discoveredAt": "2024-07-23T10:00:00Z",
+      "discoveredAt": "2024-07-23T08:00:00Z",
+      "isChallenging": true,
+      "challengingTool": "Replit Agent"
+    },
+    {
+      "name": "Lovable",
+      "summary": "Webサイト構築AIツール。Manusが競合として比較しており、Replit Agentに類似する機能を持つと見られる。",
+      "category": "development",
+      "price": "不明",
+      "discoveredAt": "2024-07-23T08:00:00Z",
       "isChallenging": true,
       "challengingTool": "Manus"
     }
@@ -88,9 +116,15 @@
   "alerts": [
     {
       "alertType": "challenger",
+      "newTool": "Claude Code",
+      "existingTool": "Replit Agent",
+      "message": "下克上の兆し：Claude CodeがReplit Agentを超える可能性。大手Anthropicの参入で開発AI市場が激変か。"
+    },
+    {
+      "alertType": "challenger",
       "newTool": "Lovable",
       "existingTool": "Manus",
-      "message": "下克上の兆し：LovableがManusを超える可能性（競合として名指しされており注視が必要）"
+      "message": "下克上の兆し：LovableがManusを超える可能性。競合から名指しされており、直接対決の構図が鮮明に。"
     }
   ]
 }
