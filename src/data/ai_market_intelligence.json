@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T14:39:57.708529+09:00",
-  "aiJudgment": "開発分野でAnthropicが「Claude Code」で参入し競争が激化。クリエイティブ分野ではSoraのサービス終了が発表され、市場の再編が予想される。",
+  "updatedAt": "2026-12-20T14:32:02.120145+09:00",
+  "aiJudgment": "開発特化(Replit)と多機能(Manus)の対決が鮮明化。Soraの終了は市場の淘汰と再編が加速していることを示唆する。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "Replit Agentはチャットでのアプリ構築から自動テストまで、本番環境を見据えた包括的な機能を提供。具体的な機能説明があり、新登場のClaude Codeより現時点での評価が高い。",
+      "reason": "チャット経由でのアプリ構築、自己テスト、外部サービス連携など、実用的な開発機能が充実。コーディング未経験者でも利用可能な点が革新的であり、開発の常識を覆す可能性を秘めているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "有料プランあり",
-          "newFeature": "高度な思考と高出力モデル搭載",
+          "price": "要確認",
+          "newFeature": "高度な思考・高出力モデル搭載",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築するAIエージェント。自動テスト機能も備え、コーディング経験は不要。"
+          "summary": "チャットでアプリやサイトを構築するAIエージェント。自己テスト機能も搭載。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "Anthropicによる新コーディングツール",
+          "price": "Claude Pro (有料プランあり)",
+          "newFeature": "新機能「Claude Duet」登場",
           "rating": 4,
           "badge": null,
-          "summary": "Anthropic社の新しいコーディング支援AI。Claudeの強力な言語能力が開発分野で期待される。"
+          "summary": "問題解決者のための思考パートナー。コーディングや大規模なタスクを支援するAI。"
         }
       ]
     },
@@ -40,16 +40,25 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成からSlack連携まで幅広い事務作業をカバー。新版2.0でゲームやビデオ制作にも対応し、他の追随を許さない多機能性で業務効率を劇的に向上させる。",
+      "reason": "スライド作成、ウェブサイト構築、デザインなど、事務・ビジネス領域の多様なタスクを単体でカバー。多機能性とインテリジェンスの高さを両立し、幅広い業務の効率化に貢献するため。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
           "price": "有料プランあり",
-          "newFeature": "Manus 2.0発表、ゲーム・ビデオ制作追加",
+          "newFeature": "Manus 2.0、ゲーム・動画作成",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、ゲーム、ビデオ等を制作する多機能AI。Slack連携などビジネス利用にも強い。"
+          "summary": "スライド、ウェブサイト、ゲーム、動画まで作成可能な多機能AI。業務を支援。"
+        },
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "price": "Claude Pro (有料プランあり)",
+          "newFeature": "プロアクティブエージェントDuet",
+          "rating": 4,
+          "badge": null,
+          "summary": "プロアクティブなエージェント「Duet」が、最高の仕事のための作業を支援。"
         }
       ]
     },
@@ -61,61 +70,38 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "Soraがサービス終了を発表したため、高品質な画像生成で市場をリードし、今後の新プロジェクトにも期待がかかるMidjourneyが今月の最強選択となる。",
+      "reason": "AI画像生成の品質において依然として最高峰。美しさを追求する明確なビジョンを持ち、クリエイターから絶大な支持を得ているため。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プランあり",
-          "newFeature": "今後数ヶ月で新プロジェクト公開予定",
+          "price": "有料プランのみ",
+          "newFeature": "新規プロジェクトを複数準備中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "高品質で芸術的な画像を生成するAI。世界で最も美しいAIモデルを自負し、クリエイターに人気。"
+          "summary": "世界で最も美しいAIモデルを構築する研究所。高品質な画像生成で知られる。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "ゲーム・動画・音楽生成機能",
+          "rating": 4,
+          "badge": null,
+          "summary": "デザイン、画像、音楽、動画、ゲームまで、幅広いクリエイティブ制作が可能。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "サービス終了（2026年予定）",
+          "newFeature": "サービス終了のアナウンス",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIのテキストtoビデオ生成AI。2026年にサービス終了が発表されている。"
+          "summary": "OpenAIの動画生成AI。2026年9月にサービスを完全に終了済み。"
         }
       ]
     }
   ],
-  "newToolsToday": [
-    {
-      "name": "Claude Code",
-      "summary": "Anthropicが発表した新しいコーディング支援AI。Claudeの技術を基盤とした開発ツールと期待される。",
-      "category": "development",
-      "price": "不明",
-      "discoveredAt": "2025-07-22T15:05:42.000Z",
-      "isChallenging": true,
-      "challengingTool": "Replit Agent"
-    },
-    {
-      "name": "Lovable",
-      "summary": "開発者向けツール(.dev)。Manusが競合として比較しており、何らかの制作機能を持つと推測される。",
-      "category": "development",
-      "price": "不明",
-      "discoveredAt": "2025-07-22T15:05:42.000Z",
-      "isChallenging": true,
-      "challengingTool": "Manus"
-    }
-  ],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Claude Code",
-      "existingTool": "Replit Agent",
-      "message": "下克上の兆し：Anthropicの新星「Claude Code」が、既存の開発エージェント市場を揺るがす可能性。"
-    },
-    {
-      "alertType": "challenger",
-      "newTool": "Lovable",
-      "existingTool": "Manus",
-      "message": "下克上の兆し：「Lovable」が競合として浮上。多機能ツール「Manus」の地位を脅かす存在になるか注目。"
-    }
-  ]
+  "newToolsToday": [],
+  "alerts": []
 }
