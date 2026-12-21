@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T14:32:02.120145+09:00",
-  "aiJudgment": "開発特化(Replit)と多機能(Manus)の対決が鮮明化。Soraの終了は市場の淘汰と再編が加速していることを示唆する。",
+  "updatedAt": "2026-12-21T15:05:44.587856+09:00",
+  "aiJudgment": "開発分野ではReplit Agentが自動化で独走。クリエイティブではManusが多機能化を推進。市場は専門特化と多機能化の二極化が進んでいる。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャット経由でのアプリ構築、自己テスト、外部サービス連携など、実用的な開発機能が充実。コーディング未経験者でも利用可能な点が革新的であり、開発の常識を覆す可能性を秘めているため。",
+      "reason": "チャットでのアプリ構築に加え、自動テストやWeb検索、高度な思考モードといった実用的な新機能を多数発表。開発の自動化を大きく前進させており、今月の最強と判断。",
       "tools": [
         {
-          "id": "replit-agent",
+          "id": "tool-replitagent",
           "name": "Replit Agent",
-          "price": "要確認",
-          "newFeature": "高度な思考・高出力モデル搭載",
+          "price": "要問合せ",
+          "newFeature": "自動テスト、高度な思考モード搭載",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築するAIエージェント。自己テスト機能も搭載。"
+          "summary": "チャットでアプリを構築・改善するAIコーディングエージェント。"
         },
         {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "Claude Pro (有料プランあり)",
-          "newFeature": "新機能「Claude Duet」登場",
+          "id": "tool-lovable",
+          "name": "Lovable",
+          "price": "要問合せ",
+          "newFeature": "新製品・社内ツールを高速構築",
           "rating": 4,
           "badge": null,
-          "summary": "問題解決者のための思考パートナー。コーディングや大規模なタスクを支援するAI。"
+          "summary": "テンプレートと連携でアプリやサイトを数分で構築するプラットフォーム。"
+        },
+        {
+          "id": "tool-manus-dev",
+          "name": "Manus",
+          "price": "要問合せ",
+          "newFeature": "Manus 2.0でウェブサイト構築強化",
+          "rating": 3,
+          "badge": null,
+          "summary": "ウェブサイトやゲームなど多様な制作が可能な多機能インテリジェンス。"
+        },
+        {
+          "id": "tool-claudecode",
+          "name": "Claude Code",
+          "price": "不明",
+          "newFeature": "詳細不明（要ログイン）",
+          "rating": 2,
+          "badge": null,
+          "summary": "Claudeのコーディング特化機能と思われるが、現在アクセス制限中。"
         }
       ]
     },
@@ -40,25 +58,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成、ウェブサイト構築、デザインなど、事務・ビジネス領域の多様なタスクを単体でカバー。多機能性とインテリジェンスの高さを両立し、幅広い業務の効率化に貢献するため。",
+      "reason": "スライド作成など事務作業を自動化する機能を持ち、この分野で最も多機能。他の特化ツールに比べ汎用性が高く、今後のアップデートに期待が持てるため選出。",
       "tools": [
         {
-          "id": "manus",
+          "id": "tool-manus-prod",
           "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "Manus 2.0、ゲーム・動画作成",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、ゲーム、動画まで作成可能な多機能AI。業務を支援。"
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "Claude Pro (有料プランあり)",
-          "newFeature": "プロアクティブエージェントDuet",
+          "price": "要問合せ",
+          "newFeature": "スライド作成、デザイン自動化",
           "rating": 4,
-          "badge": null,
-          "summary": "プロアクティブなエージェント「Duet」が、最高の仕事のための作業を支援。"
+          "badge": "AI's Choice",
+          "summary": "スライド作成やデザインなど、事務作業もカバーする多機能AI。"
         }
       ]
     },
@@ -67,41 +76,58 @@
       "label": "クリエイティブ",
       "icon": "palette",
       "winner": {
-        "name": "Midjourney",
+        "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "AI画像生成の品質において依然として最高峰。美しさを追求する明確なビジョンを持ち、クリエイターから絶大な支持を得ているため。",
+      "reason": "既存のデザインや画像生成に加え、「ゲーム作成」「ビデオ作成」という新機能を明確に発表。クリエイティブ領域での機能拡張が最も顕著であり、今月の勝者と評価。",
       "tools": [
         {
-          "id": "midjourney",
-          "name": "Midjourney",
-          "price": "有料プランのみ",
-          "newFeature": "新規プロジェクトを複数準備中",
+          "id": "tool-manus-creative",
+          "name": "Manus",
+          "price": "要問合せ",
+          "newFeature": "ゲーム作成・ビデオ作成機能を追加",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを構築する研究所。高品質な画像生成で知られる。"
+          "summary": "デザイン、音楽、ビデオ、ゲームまで制作可能な統合クリエイティブAI。"
         },
         {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "ゲーム・動画・音楽生成機能",
+          "id": "tool-midjourney",
+          "name": "Midjourney",
+          "price": "要問合せ",
+          "newFeature": "新プロジェクトの構想を発表",
           "rating": 4,
           "badge": null,
-          "summary": "デザイン、画像、音楽、動画、ゲームまで、幅広いクリエイティブ制作が可能。"
+          "summary": "世界で最も美しいAIモデルを標榜する画像生成AIのパイオニア。"
         },
         {
-          "id": "sora",
+          "id": "tool-sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "サービス終了のアナウンス",
-          "rating": 1,
+          "price": "不明",
+          "newFeature": "詳細不明（アクセス制限中）",
+          "rating": 3,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。2026年9月にサービスを完全に終了済み。"
+          "summary": "OpenAIが開発するテキストから動画を生成するAIモデル。"
         }
       ]
     }
   ],
-  "newToolsToday": [],
-  "alerts": []
+  "newToolsToday": [
+    {
+      "name": "Lovable",
+      "summary": "新しい製品や社内ツール、ウェブサイトを数分で構築できる統合プラットフォーム。",
+      "category": "development",
+      "price": "要問合せ",
+      "discoveredAt": "2025-07-23T00:00:00.000Z",
+      "isChallenging": true,
+      "challengingTool": "Manus"
+    }
+  ],
+  "alerts": [
+    {
+      "alertType": "challenger",
+      "newTool": "Lovable",
+      "existingTool": "Manus",
+      "message": "下克上の兆し：新興のLovableが、Manusのウェブ構築領域で強力な競合となる可能性。"
+    }
+  ]
 }
