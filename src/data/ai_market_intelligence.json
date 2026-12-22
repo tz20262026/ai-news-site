@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T15:05:44.587856+09:00",
-  "aiJudgment": "開発分野ではReplit Agentが自動化で独走。クリエイティブではManusが多機能化を推進。市場は専門特化と多機能化の二極化が進んでいる。",
+  "updatedAt": "2026-12-22T15:58:02.564299+09:00",
+  "aiJudgment": "開発分野ではAIエージェント化が進展。単一ツールで複数領域をこなす多機能型と、特定領域に特化した専門型への二極化が鮮明に。",
   "segments": [
     {
       "id": "development",
@@ -10,43 +10,34 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでのアプリ構築に加え、自動テストやWeb検索、高度な思考モードといった実用的な新機能を多数発表。開発の自動化を大きく前進させており、今月の最強と判断。",
+      "reason": "チャットでアプリを構築・テスト・改善するAIエージェント機能を発表。アイデアを即座に形にする能力と、自動テストによる品質担保を高く評価。",
       "tools": [
         {
-          "id": "tool-replitagent",
+          "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要問合せ",
-          "newFeature": "自動テスト、高度な思考モード搭載",
+          "price": "要確認",
+          "newFeature": "AIエージェントによるアプリ構築",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリを構築・改善するAIコーディングエージェント。"
+          "summary": "チャットでアプリを構築するAIエージェント。コーディング不要。"
         },
         {
-          "id": "tool-lovable",
+          "id": "lovable",
           "name": "Lovable",
-          "price": "要問合せ",
-          "newFeature": "新製品・社内ツールを高速構築",
+          "price": "要確認",
+          "newFeature": "テンプレートからアプリやサイトを構築",
           "rating": 4,
           "badge": null,
-          "summary": "テンプレートと連携でアプリやサイトを数分で構築するプラットフォーム。"
+          "summary": "新しい製品や社内ツールを数分で構築できるアプリビルダー。"
         },
         {
-          "id": "tool-manus-dev",
-          "name": "Manus",
-          "price": "要問合せ",
-          "newFeature": "Manus 2.0でウェブサイト構築強化",
-          "rating": 3,
-          "badge": null,
-          "summary": "ウェブサイトやゲームなど多様な制作が可能な多機能インテリジェンス。"
-        },
-        {
-          "id": "tool-claudecode",
+          "id": "claude-code",
           "name": "Claude Code",
           "price": "不明",
-          "newFeature": "詳細不明（要ログイン）",
-          "rating": 2,
+          "newFeature": "情報取得不可",
+          "rating": 1,
           "badge": null,
-          "summary": "Claudeのコーディング特化機能と思われるが、現在アクセス制限中。"
+          "summary": "情報取得不可。セキュリティ検証ページが表示されました。"
         }
       ]
     },
@@ -58,16 +49,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成など事務作業を自動化する機能を持ち、この分野で最も多機能。他の特化ツールに比べ汎用性が高く、今後のアップデートに期待が持てるため選出。",
+      "reason": "スライド作成、ウェブ構築、リサーチなどビジネス業務を幅広く支援。Slack連携もあり、日常業務へのシームレスな統合性が際立っている。",
       "tools": [
         {
-          "id": "tool-manus-prod",
+          "id": "manus-productivity",
           "name": "Manus",
-          "price": "要問合せ",
-          "newFeature": "スライド作成、デザイン自動化",
+          "price": "要確認",
+          "newFeature": "スライド作成、Slack連携",
           "rating": 4,
           "badge": "AI's Choice",
-          "summary": "スライド作成やデザインなど、事務作業もカバーする多機能AI。"
+          "summary": "スライド、ウェブサイト、リサーチなど多機能なビジネス向けAI。"
         }
       ]
     },
@@ -79,55 +70,38 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "既存のデザインや画像生成に加え、「ゲーム作成」「ビデオ作成」という新機能を明確に発表。クリエイティブ領域での機能拡張が最も顕著であり、今月の勝者と評価。",
+      "reason": "新たにゲームと動画作成機能を追加し、クリエイティブ領域を大幅に拡充。デザイン、音楽、画像生成も可能で、万能ツールとしての地位を確立。",
       "tools": [
         {
-          "id": "tool-manus-creative",
+          "id": "manus-creative",
           "name": "Manus",
-          "price": "要問合せ",
-          "newFeature": "ゲーム作成・ビデオ作成機能を追加",
+          "price": "要確認",
+          "newFeature": "ゲーム・動画作成機能が新登場",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "デザイン、音楽、ビデオ、ゲームまで制作可能な統合クリエイティブAI。"
+          "summary": "デザイン、音楽、動画、ゲームまで作れる万能クリエイティブAI。"
         },
         {
-          "id": "tool-midjourney",
+          "id": "midjourney",
           "name": "Midjourney",
-          "price": "要問合せ",
-          "newFeature": "新プロジェクトの構想を発表",
-          "rating": 4,
-          "badge": null,
-          "summary": "世界で最も美しいAIモデルを標榜する画像生成AIのパイオニア。"
-        },
-        {
-          "id": "tool-sora",
-          "name": "Sora",
-          "price": "不明",
-          "newFeature": "詳細不明（アクセス制限中）",
+          "price": "要確認",
+          "newFeature": "新プロジェクトを複数テーマで展開予定",
           "rating": 3,
           "badge": null,
-          "summary": "OpenAIが開発するテキストから動画を生成するAIモデル。"
+          "summary": "世界で最も美しいAIモデルを構築する研究所発の画像生成AI。"
+        },
+        {
+          "id": "sora",
+          "name": "Sora",
+          "price": "不明",
+          "newFeature": "情報取得不可",
+          "rating": 1,
+          "badge": null,
+          "summary": "情報取得不可。セキュリティ検証ページが表示されました。"
         }
       ]
     }
   ],
-  "newToolsToday": [
-    {
-      "name": "Lovable",
-      "summary": "新しい製品や社内ツール、ウェブサイトを数分で構築できる統合プラットフォーム。",
-      "category": "development",
-      "price": "要問合せ",
-      "discoveredAt": "2025-07-23T00:00:00.000Z",
-      "isChallenging": true,
-      "challengingTool": "Manus"
-    }
-  ],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Lovable",
-      "existingTool": "Manus",
-      "message": "下克上の兆し：新興のLovableが、Manusのウェブ構築領域で強力な競合となる可能性。"
-    }
-  ]
+  "newToolsToday": [],
+  "alerts": []
 }
