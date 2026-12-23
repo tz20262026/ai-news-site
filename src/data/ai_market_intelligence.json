@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T15:58:02.564299+09:00",
-  "aiJudgment": "開発分野ではAIエージェント化が進展。単一ツールで複数領域をこなす多機能型と、特定領域に特化した専門型への二極化が鮮明に。",
+  "updatedAt": "2026-12-23T15:26:26.692629+09:00",
+  "aiJudgment": "開発ツールはエージェント化が加速。Soraの失速で動画生成市場に空白が生まれ、Manusのような多機能ツールがその隙を狙う、激動の月。",
   "segments": [
     {
       "id": "development",
@@ -10,34 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでアプリを構築・テスト・改善するAIエージェント機能を発表。アイデアを即座に形にする能力と、自動テストによる品質担保を高く評価。",
+      "reason": "チャットでのアプリ構築、自動テスト、Web検索を統合。高度な思考モデルも搭載し、実用的な開発エージェントとして他を圧倒する完成度を見せているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
           "price": "要確認",
-          "newFeature": "AIエージェントによるアプリ構築",
+          "newFeature": "高度な思考と高出力モデル",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリを構築するAIエージェント。コーディング不要。"
+          "summary": "チャットでアプリを構築するAIエージェント。自動テスト機能も搭載。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "要確認",
+          "newFeature": "ゲーム・動画生成機能追加",
+          "rating": 5,
+          "badge": null,
+          "summary": "Webサイトからゲームまで作る多機能AI。他ツールとの比較を公開。"
         },
         {
           "id": "lovable",
           "name": "Lovable",
           "price": "要確認",
-          "newFeature": "テンプレートからアプリやサイトを構築",
+          "newFeature": "新テンプレートと機能追加",
           "rating": 4,
           "badge": null,
-          "summary": "新しい製品や社内ツールを数分で構築できるアプリビルダー。"
+          "summary": "製品や社内ツールを構築するプラットフォーム。豊富なテンプレートが魅力。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "情報取得不可",
-          "rating": 1,
+          "price": "要確認",
+          "newFeature": "公式サイト情報更新",
+          "rating": 3,
           "badge": null,
-          "summary": "情報取得不可。セキュリティ検証ページが表示されました。"
+          "summary": "Anthropic製のコーディング支援AI。高い言語理解能力に期待。"
         }
       ]
     },
@@ -46,62 +55,59 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "Manus",
+        "name": "該当なし",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成、ウェブ構築、リサーチなどビジネス業務を幅広く支援。Slack連携もあり、日常業務へのシームレスな統合性が際立っている。",
-      "tools": [
-        {
-          "id": "manus-productivity",
-          "name": "Manus",
-          "price": "要確認",
-          "newFeature": "スライド作成、Slack連携",
-          "rating": 4,
-          "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、リサーチなど多機能なビジネス向けAI。"
-        }
-      ]
+      "reason": "今月の情報では、事務効率化に特化した注目すべきアップデートを行ったツールは確認されませんでした。",
+      "tools": []
     },
     {
       "id": "creative",
       "label": "クリエイティブ",
       "icon": "palette",
       "winner": {
-        "name": "Manus",
+        "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "新たにゲームと動画作成機能を追加し、クリエイティブ領域を大幅に拡充。デザイン、音楽、画像生成も可能で、万能ツールとしての地位を確立。",
+      "reason": "AIアート生成の品質で依然として最高峰に君臨。今後のプロジェクトへの期待感も高く、クリエイティブ分野のリーダーとしての地位を維持しているため。",
       "tools": [
-        {
-          "id": "manus-creative",
-          "name": "Manus",
-          "price": "要確認",
-          "newFeature": "ゲーム・動画作成機能が新登場",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "デザイン、音楽、動画、ゲームまで作れる万能クリエイティブAI。"
-        },
         {
           "id": "midjourney",
           "name": "Midjourney",
           "price": "要確認",
-          "newFeature": "新プロジェクトを複数テーマで展開予定",
-          "rating": 3,
+          "newFeature": "新プロジェクトの予告",
+          "rating": 5,
+          "badge": "AI's Choice",
+          "summary": "高品質なAIアートを生成。想像力を刺激する新たなプロジェクトを予告。"
+        },
+        {
+          "id": "manus-creative",
+          "name": "Manus",
+          "price": "要確認",
+          "newFeature": "ゲーム・動画生成機能追加",
+          "rating": 4,
           "badge": null,
-          "summary": "世界で最も美しいAIモデルを構築する研究所発の画像生成AI。"
+          "summary": "デザイン、音楽、動画まで生成する統合クリエイティブツール。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "不明",
-          "newFeature": "情報取得不可",
+          "price": "N/A",
+          "newFeature": "サービス提供停止の可能性",
           "rating": 1,
           "badge": null,
-          "summary": "情報取得不可。セキュリティ検証ページが表示されました。"
+          "summary": "OpenAIの動画生成AI。公式サイトがアクセス不能で提供停止の懸念。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": []
+  "alerts": [
+    {
+      "alertType": "challenger",
+      "newTool": "Manus",
+      "existingTool": "Replit",
+      "message": "下克上の兆し：Manusが多機能性を武器に、開発特化のReplitに挑戦状"
+    }
+  ]
 }
