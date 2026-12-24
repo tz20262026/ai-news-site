@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T15:26:26.692629+09:00",
-  "aiJudgment": "開発ツールはエージェント化が加速。Soraの失速で動画生成市場に空白が生まれ、Manusのような多機能ツールがその隙を狙う、激動の月。",
+  "updatedAt": "2026-12-24T15:36:12.838141+09:00",
+  "aiJudgment": "開発分野ではReplit Agentがエージェント機能で一歩リード。Manusは多機能化を推進し複数分野で存在感を示す。市場の進化は加速している。",
   "segments": [
     {
       "id": "development",
@@ -10,43 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでのアプリ構築、自動テスト、Web検索を統合。高度な思考モデルも搭載し、実用的な開発エージェントとして他を圧倒する完成度を見せているため。",
+      "reason": "チャットでアプリを構築し自己テストまで行うエージェント機能は画期的。具体的な機能アップデートが明確で、開発の未来像を提示しているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要確認",
-          "newFeature": "高度な思考と高出力モデル",
+          "price": "要問合せ",
+          "newFeature": "チャットでのアプリ構築、自己テスト機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリを構築するAIエージェント。自動テスト機能も搭載。"
+          "summary": "チャットでアプリを構築・改善するAIエージェント。Web検索や自己テスト機能も搭載。"
         },
         {
           "id": "manus",
           "name": "Manus",
-          "price": "要確認",
-          "newFeature": "ゲーム・動画生成機能追加",
-          "rating": 5,
-          "badge": null,
-          "summary": "Webサイトからゲームまで作る多機能AI。他ツールとの比較を公開。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "要確認",
-          "newFeature": "新テンプレートと機能追加",
+          "price": "有料プランあり",
+          "newFeature": "ゲーム作成、ビデオ機能が追加",
           "rating": 4,
           "badge": null,
-          "summary": "製品や社内ツールを構築するプラットフォーム。豊富なテンプレートが魅力。"
+          "summary": "Webサイトやゲームも作れる多機能AIプラットフォーム。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "要確認",
-          "newFeature": "公式サイト情報更新",
+          "price": "要問合せ",
+          "newFeature": "特になし（事業者情報更新）",
           "rating": 3,
           "badge": null,
-          "summary": "Anthropic製のコーディング支援AI。高い言語理解能力に期待。"
+          "summary": "Anthropicが提供するコーディング支援AI。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "不明",
+          "newFeature": "アクセス不可",
+          "rating": 1,
+          "badge": null,
+          "summary": "サイトアクセス不可。Cloudflareのセキュリティ画面が表示されている。"
         }
       ]
     },
@@ -55,59 +55,62 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "該当なし",
+        "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "今月の情報では、事務効率化に特化した注目すべきアップデートを行ったツールは確認されませんでした。",
-      "tools": []
+      "reason": "スライド作成やSlack連携など、事務作業を効率化する機能を複数提供。他に強力な競合情報がないため、今月の最強選択とする。",
+      "tools": [
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "スライド作成、Slack連携など",
+          "rating": 4,
+          "badge": "AI's Choice",
+          "summary": "スライド、Web、ゲーム、動画まで作成可能な多機能AIプラットフォーム。"
+        }
+      ]
     },
     {
       "id": "creative",
       "label": "クリエイティブ",
       "icon": "palette",
       "winner": {
-        "name": "Midjourney",
+        "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "AIアート生成の品質で依然として最高峰に君臨。今後のプロジェクトへの期待感も高く、クリエイティブ分野のリーダーとしての地位を維持しているため。",
+      "reason": "画像、音楽に加え、新たにゲーム作成やビデオ機能を強化。一つのプラットフォームで多様なクリエイティブ活動を支援する姿勢を高く評価。",
       "tools": [
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "有料プランあり",
+          "newFeature": "ゲーム作成、ビデオ機能が追加",
+          "rating": 4,
+          "badge": "AI's Choice",
+          "summary": "スライド、Web、ゲーム、動画まで作成可能な多機能AIプラットフォーム。"
+        },
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "要確認",
-          "newFeature": "新プロジェクトの予告",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "高品質なAIアートを生成。想像力を刺激する新たなプロジェクトを予告。"
-        },
-        {
-          "id": "manus-creative",
-          "name": "Manus",
-          "price": "要確認",
-          "newFeature": "ゲーム・動画生成機能追加",
+          "price": "有料プランあり",
+          "newFeature": "特になし（企業情報更新）",
           "rating": 4,
           "badge": null,
-          "summary": "デザイン、音楽、動画まで生成する統合クリエイティブツール。"
+          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "N/A",
-          "newFeature": "サービス提供停止の可能性",
-          "rating": 1,
+          "price": "不明",
+          "newFeature": "アクセス不可",
+          "rating": 2,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。公式サイトがアクセス不能で提供停止の懸念。"
+          "summary": "サイトアクセス不可。OpenAIの動画生成AIだが、サイトに問題が発生中。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Manus",
-      "existingTool": "Replit",
-      "message": "下克上の兆し：Manusが多機能性を武器に、開発特化のReplitに挑戦状"
-    }
-  ]
+  "alerts": []
 }
