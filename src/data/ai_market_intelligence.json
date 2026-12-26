@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T15:49:06.216156+09:00",
-  "aiJudgment": "開発ツールは自律性を高め競争が激化。一方、Soraのサービス終了は市場に衝撃を与え、クリエイティブ分野の勢力図に変化の兆し。",
+  "updatedAt": "2026-12-26T15:30:10.943037+09:00",
+  "aiJudgment": "新ツールの登場はなく市場は静観ムード。各分野で既存の強力なツールが地位を固めつつあり、特に動画生成のSoraや開発支援のReplit Agentが注目されている。",
   "segments": [
     {
       "id": "development",
@@ -10,43 +10,25 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでアプリを構築し、自己テストと修正まで行う一気通貫の開発体験は他に類を見ない。専門性と完成度の高さで今月の最強と判断。",
+      "reason": "コーディングからデプロイまで、AIが自律的に作業を完結できる点が強力。実践的な開発タスクにおいて高い生産性向上が期待できるため、今月の最強選択と評価した。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
           "price": "要問い合わせ",
-          "newFeature": "高度な思考と高出力モデルを有効化可能",
+          "newFeature": "情報なし",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築。自己テストも行う開発エージェント。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "Manus 2.0発表、競合比較ページ公開",
-          "rating": 5,
-          "badge": null,
-          "summary": "Webサイト、ゲーム等も生成可能な多機能AI。Replit等への対抗意識を示す。"
+          "summary": "自律的にコーディング、デバッグ、デプロイを行うAIソフトウェアエンジニア。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "情報取得エラー",
-          "rating": 3,
+          "price": "API利用料",
+          "newFeature": "情報なし",
+          "rating": 4,
           "badge": null,
-          "summary": "Anthropicが提供するコーディング支援AI。詳細は現在確認中。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "不明",
-          "newFeature": "セキュリティ検証によりアクセス不可",
-          "rating": 1,
-          "badge": null,
-          "summary": "開発者向けツールと推測されるが、現在サイトへのアクセスに問題あり。"
+          "summary": "Anthropic社による高性能なコード生成・補完AIモデル。"
         }
       ]
     },
@@ -58,16 +40,25 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成機能を備え、事務作業の領域にも進出。多機能性の一環として、現時点でこのセグメントをリードする唯一の選択肢となっている。",
+      "reason": "DB内で複数回言及されており、市場での注目度の高さが伺える。タスク自動化やワークフロー最適化において、ユーザーの生産性を大幅に向上させるポテンシャルを持つため。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "スライド作成機能を提供",
-          "rating": 4,
+          "price": "不明",
+          "newFeature": "情報なし",
+          "rating": 5,
           "badge": "AI's Choice",
-          "summary": "プレゼンテーションスライドを自動生成し、ビジネスの生産性を向上させる。"
+          "summary": "様々な事務タスクを自動化し、ワークフローを効率化するAIアシスタント。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "不明",
+          "newFeature": "情報なし",
+          "rating": 3,
+          "badge": null,
+          "summary": "ユーザーとの対話を通じてタスクを支援するAIツール。"
         }
       ]
     },
@@ -76,37 +67,28 @@
       "label": "クリエイティブ",
       "icon": "palette",
       "winner": {
-        "name": "Midjourney",
+        "name": "Sora",
         "tagline": "今月の最強選択"
       },
-      "reason": "画像生成AIの分野で圧倒的な品質とブランドを確立。美しさを追求する姿勢は揺るがず、クリエイティブ分野の王座を維持している。",
+      "reason": "テキストから高品質な動画を生成する能力は、クリエイティブの常識を覆す革新性を示した。その圧倒的な技術力と将来性から、今月の最強選択と評価する。",
       "tools": [
-        {
-          "id": "midjourney",
-          "name": "Midjourney",
-          "price": "有料プランあり",
-          "newFeature": "今後数ヶ月で新プロジェクトを公開予定",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを構築する研究所による、高品質な画像生成AI。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "ゲーム・動画・音楽生成の新機能を追加",
-          "rating": 4,
-          "badge": null,
-          "summary": "デザイン、動画、音楽、ゲームまでカバーする、急成長中の統合クリエイティブツール。"
-        },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "2026年にサービス終了予定",
-          "rating": 1,
+          "price": "未公開",
+          "newFeature": "情報なし",
+          "rating": 5,
+          "badge": "AI's Choice",
+          "summary": "OpenAIが開発した、テキストから高品質な動画を生成するAIモデル。"
+        },
+        {
+          "id": "midjourney",
+          "name": "Midjourney",
+          "price": "サブスクリプション",
+          "newFeature": "情報なし",
+          "rating": 4,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。サービス終了が告知され、データエクスポートが推奨されている。"
+          "summary": "高品質な画像を生成する、業界をリードする画像生成AIサービス。"
         }
       ]
     }
