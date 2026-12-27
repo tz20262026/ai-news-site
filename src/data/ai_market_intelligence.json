@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:30:10.943037+09:00",
-  "aiJudgment": "新ツールの登場はなく市場は静観ムード。各分野で既存の強力なツールが地位を固めつつあり、特に動画生成のSoraや開発支援のReplit Agentが注目されている。",
+  "updatedAt": "2026-12-27T15:21:32.753386+09:00",
+  "aiJudgment": "開発分野ではReplit Agentが実用性で一歩リード。一方、Manusが多機能性を武器に複数分野で存在感を示し、市場の競争は激化している。",
   "segments": [
     {
       "id": "development",
@@ -10,25 +10,34 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "コーディングからデプロイまで、AIが自律的に作業を完結できる点が強力。実践的な開発タスクにおいて高い生産性向上が期待できるため、今月の最強選択と評価した。",
+      "reason": "チャットでのアプリ構築、自動テスト、高度な思考モデルなど、実用的な機能が充実。非エンジニアでも使える手軽さと本番環境を見据えた設計が高く評価できる。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要問い合わせ",
-          "newFeature": "情報なし",
+          "price": "価格情報",
+          "newFeature": "チャットでアプリを構築・改良",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "自律的にコーディング、デバッグ、デプロイを行うAIソフトウェアエンジニア。"
+          "summary": "チャットでアプリやサイトを構築。コーディング不要でエンジニアチームのように動作。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "API利用料",
-          "newFeature": "情報なし",
-          "rating": 4,
+          "price": "価格情報",
+          "newFeature": "詳細不明（公式サイト情報不足）",
+          "rating": 3,
           "badge": null,
-          "summary": "Anthropic社による高性能なコード生成・補完AIモデル。"
+          "summary": "Anthropicによるコーディング支援AI。詳細は公式サイトで要確認。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "価格情報",
+          "newFeature": "情報取得不可（アクセスエラー）",
+          "rating": 2,
+          "badge": null,
+          "summary": "開発者向けAIツール。現在、公式サイトへのアクセスに問題が発生中。"
         }
       ]
     },
@@ -40,25 +49,16 @@
         "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "DB内で複数回言及されており、市場での注目度の高さが伺える。タスク自動化やワークフロー最適化において、ユーザーの生産性を大幅に向上させるポテンシャルを持つため。",
+      "reason": "スライド作成からサイト構築、デザインまで幅広い業務を1ツールでカバー。Manus 2.0へのアップデートで動画やゲーム生成も可能になり、汎用性がさらに向上した。",
       "tools": [
         {
           "id": "manus",
           "name": "Manus",
-          "price": "不明",
-          "newFeature": "情報なし",
-          "rating": 5,
+          "price": "Pricingページあり",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成機能追加",
+          "rating": 4,
           "badge": "AI's Choice",
-          "summary": "様々な事務タスクを自動化し、ワークフローを効率化するAIアシスタント。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "不明",
-          "newFeature": "情報なし",
-          "rating": 3,
-          "badge": null,
-          "summary": "ユーザーとの対話を通じてタスクを支援するAIツール。"
+          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。Slack連携も可能。"
         }
       ]
     },
@@ -67,32 +67,39 @@
       "label": "クリエイティブ",
       "icon": "palette",
       "winner": {
-        "name": "Sora",
+        "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "テキストから高品質な動画を生成する能力は、クリエイティブの常識を覆す革新性を示した。その圧倒的な技術力と将来性から、今月の最強選択と評価する。",
+      "reason": "画像生成AIの品質において依然としてトップクラス。アート性の高い表現力と安定したサービス提供を評価。今後の新プロジェクトへの期待感も高い。",
       "tools": [
-        {
-          "id": "sora",
-          "name": "Sora",
-          "price": "未公開",
-          "newFeature": "情報なし",
-          "rating": 5,
-          "badge": "AI's Choice",
-          "summary": "OpenAIが開発した、テキストから高品質な動画を生成するAIモデル。"
-        },
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "サブスクリプション",
-          "newFeature": "情報なし",
+          "price": "価格情報",
+          "newFeature": "新プロジェクトを順次公開予定",
+          "rating": 5,
+          "badge": "AI's Choice",
+          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。芸術性の高いアウトプットが特徴。"
+        },
+        {
+          "id": "sora",
+          "name": "Sora",
+          "price": "価格情報",
+          "newFeature": "情報取得不可（アクセスエラー）",
           "rating": 4,
           "badge": null,
-          "summary": "高品質な画像を生成する、業界をリードする画像生成AIサービス。"
+          "summary": "OpenAIが開発するテキストから動画を生成するAI。アクセスに問題が発生中。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": []
+  "alerts": [
+    {
+      "alertType": "challenger",
+      "newTool": "Manus",
+      "existingTool": "Replit Agent",
+      "message": "下克上の兆し：Manusが多機能性を武器に、開発特化のReplit Agentの牙城を崩す可能性あり。"
+    }
+  ]
 }
