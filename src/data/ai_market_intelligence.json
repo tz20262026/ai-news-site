@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T15:21:32.753386+09:00",
-  "aiJudgment": "開発分野ではReplit Agentが実用性で一歩リード。一方、Manusが多機能性を武器に複数分野で存在感を示し、市場の競争は激化している。",
+  "updatedAt": "2026-12-28T16:15:40.706301+09:00",
+  "aiJudgment": "「開発」分野でチャットによるアプリ自動構築エージェント化が加速。一方「クリエイティブ」ではSoraのサービス終了が発表され、市場の再編が予想される。",
   "segments": [
     {
       "id": "development",
@@ -10,34 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャットでのアプリ構築、自動テスト、高度な思考モデルなど、実用的な機能が充実。非エンジニアでも使える手軽さと本番環境を見据えた設計が高く評価できる。",
+      "reason": "チャット形式でアプリを構築し、Web検索やコードの自己テスト・修正まで自動で行う。実用的なアプリケーション開発において、最も具体的で強力な機能を提供しているため。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "価格情報",
-          "newFeature": "チャットでアプリを構築・改良",
+          "price": "不明",
+          "newFeature": "高度な思考と高出力モデル",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやサイトを構築。コーディング不要でエンジニアチームのように動作。"
-        },
-        {
-          "id": "claude-code",
-          "name": "Claude Code",
-          "price": "価格情報",
-          "newFeature": "詳細不明（公式サイト情報不足）",
-          "rating": 3,
-          "badge": null,
-          "summary": "Anthropicによるコーディング支援AI。詳細は公式サイトで要確認。"
+          "summary": "チャットでアプリを構築するAIエージェント。Web検索や自己テスト機能も搭載。"
         },
         {
           "id": "lovable",
           "name": "Lovable",
-          "price": "価格情報",
-          "newFeature": "情報取得不可（アクセスエラー）",
-          "rating": 2,
+          "price": "不明",
+          "newFeature": "多様なテンプレートと外部ツール連携",
+          "rating": 4,
           "badge": null,
-          "summary": "開発者向けAIツール。現在、公式サイトへのアクセスに問題が発生中。"
+          "summary": "自然言語でアプリやWebサイトを構築。豊富なテンプレートと外部連携が強み。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "不明",
+          "newFeature": "ゲーム・ビデオ制作機能を追加",
+          "rating": 4,
+          "badge": null,
+          "summary": "Webサイトからゲームまで多岐にわたる制作が可能な統合AIプラットフォーム。"
+        },
+        {
+          "id": "claude-code",
+          "name": "Claude Code",
+          "price": "不明",
+          "newFeature": "Anthropicによるコーディング特化AI",
+          "rating": 3,
+          "badge": null,
+          "summary": "Anthropicが提供するコーディング支援に特化したAIアシスタント。"
         }
       ]
     },
@@ -46,21 +55,11 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "Manus",
+        "name": "該当なし",
         "tagline": "今月の最強選択"
       },
-      "reason": "スライド作成からサイト構築、デザインまで幅広い業務を1ツールでカバー。Manus 2.0へのアップデートで動画やゲーム生成も可能になり、汎用性がさらに向上した。",
-      "tools": [
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "Pricingページあり",
-          "newFeature": "Manus 2.0発表、ゲーム・動画生成機能追加",
-          "rating": 4,
-          "badge": "AI's Choice",
-          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多機能AI。Slack連携も可能。"
-        }
-      ]
+      "reason": "今月の新情報では、事務効率化に特化した革新的なツールは観測されませんでした。開発やクリエイティブ分野での応用が期待されます。",
+      "tools": []
     },
     {
       "id": "creative",
@@ -70,36 +69,38 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "画像生成AIの品質において依然としてトップクラス。アート性の高い表現力と安定したサービス提供を評価。今後の新プロジェクトへの期待感も高い。",
+      "reason": "画像生成分野で圧倒的な品質とブランドを確立。人間精神の増幅という壮大なビジョンを掲げ、今後のプロジェクトにも期待が持てるため。Soraのサービス終了も追い風。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "価格情報",
-          "newFeature": "新プロジェクトを順次公開予定",
+          "price": "不明",
+          "newFeature": "人間精神を増幅する新インフラ構築",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。芸術性の高いアウトプットが特徴。"
+          "summary": "世界で最も美しいAIモデルを目指す画像生成AI。芸術的な表現に強み。"
+        },
+        {
+          "id": "manus",
+          "name": "Manus",
+          "price": "不明",
+          "newFeature": "ゲーム・ビデオ制作機能を追加",
+          "rating": 4,
+          "badge": null,
+          "summary": "デザイン、スライド、ビデオ、ゲーム制作まで対応する多機能クリエイティブAI。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "価格情報",
-          "newFeature": "情報取得不可（アクセスエラー）",
-          "rating": 4,
+          "price": "サービス終了",
+          "newFeature": "【重要】2026年にサービス終了予定",
+          "rating": 1,
           "badge": null,
-          "summary": "OpenAIが開発するテキストから動画を生成するAI。アクセスに問題が発生中。"
+          "summary": "OpenAIの動画生成AI。Web・アプリ版は2026年4月にサービス終了。"
         }
       ]
     }
   ],
   "newToolsToday": [],
-  "alerts": [
-    {
-      "alertType": "challenger",
-      "newTool": "Manus",
-      "existingTool": "Replit Agent",
-      "message": "下克上の兆し：Manusが多機能性を武器に、開発特化のReplit Agentの牙城を崩す可能性あり。"
-    }
-  ]
+  "alerts": []
 }
