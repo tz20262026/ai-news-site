@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T16:15:40.706301+09:00",
-  "aiJudgment": "「開発」分野でチャットによるアプリ自動構築エージェント化が加速。一方「クリエイティブ」ではSoraのサービス終了が発表され、市場の再編が予想される。",
+  "updatedAt": "2026-12-29T16:35:35.775212+09:00",
+  "aiJudgment": "開発ツール市場は機能競争が激化。Replitが頭一つ抜ける。クリエイティブではSoraの終了でMidjourneyが独走態勢に。",
   "segments": [
     {
       "id": "development",
@@ -10,43 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャット形式でアプリを構築し、Web検索やコードの自己テスト・修正まで自動で行う。実用的なアプリケーション開発において、最も具体的で強力な機能を提供しているため。",
+      "reason": "チャット経由でのアプリ構築、自己テスト・修正機能、最新情報へのWebアクセスなど、実用的な開発能力で他を圧倒。専門知識不要で本番環境レベルのアプリを構築できる点が評価された。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "不明",
-          "newFeature": "高度な思考と高出力モデル",
+          "price": "要問い合わせ",
+          "newFeature": "高度な思考と高出力モデルの有効化",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリを構築するAIエージェント。Web検索や自己テスト機能も搭載。"
+          "summary": "チャットでアプリやウェブサイトを構築するAIコーディングエージェント。コーディング経験不要。"
         },
         {
           "id": "lovable",
           "name": "Lovable",
-          "price": "不明",
-          "newFeature": "多様なテンプレートと外部ツール連携",
+          "price": "有料プランあり",
+          "newFeature": "新機能情報なし",
           "rating": 4,
           "badge": null,
-          "summary": "自然言語でアプリやWebサイトを構築。豊富なテンプレートと外部連携が強み。"
+          "summary": "新しい製品や社内ツールを数分で構築できるアプリ＆ウェブサイトビルダー。"
         },
         {
           "id": "manus",
           "name": "Manus",
-          "price": "不明",
-          "newFeature": "ゲーム・ビデオ制作機能を追加",
+          "price": "有料プランあり",
+          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
           "rating": 4,
           "badge": null,
-          "summary": "Webサイトからゲームまで多岐にわたる制作が可能な統合AIプラットフォーム。"
+          "summary": "スライド、ウェブサイト、ゲーム、ビデオなど多様なコンテンツを生成するAI。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
           "price": "不明",
-          "newFeature": "Anthropicによるコーディング特化AI",
+          "newFeature": "新機能情報なし",
           "rating": 3,
           "badge": null,
-          "summary": "Anthropicが提供するコーディング支援に特化したAIアシスタント。"
+          "summary": "Anthropicによるコーディング支援AI。詳細は現在韓国語情報のみ。"
         }
       ]
     },
@@ -58,7 +58,7 @@
         "name": "該当なし",
         "tagline": "今月の最強選択"
       },
-      "reason": "今月の新情報では、事務効率化に特化した革新的なツールは観測されませんでした。開発やクリエイティブ分野での応用が期待されます。",
+      "reason": "今月は事務効率化セグメントで特筆すべきアップデートや新ツールが観測されなかったため、勝者は選出されませんでした。",
       "tools": []
     },
     {
@@ -69,34 +69,25 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "画像生成分野で圧倒的な品質とブランドを確立。人間精神の増幅という壮大なビジョンを掲げ、今後のプロジェクトにも期待が持てるため。Soraのサービス終了も追い風。",
+      "reason": "競合のSoraがサービス終了を発表する中、Midjourneyは新たなプロジェクトを予告し、その地位を不動のものとした。圧倒的な品質と今後の展開への期待から選出。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "不明",
-          "newFeature": "人間精神を増幅する新インフラ構築",
+          "price": "有料プランあり",
+          "newFeature": "新プロジェクトを複数テーマで準備中",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを目指す画像生成AI。芸術的な表現に強み。"
-        },
-        {
-          "id": "manus",
-          "name": "Manus",
-          "price": "不明",
-          "newFeature": "ゲーム・ビデオ制作機能を追加",
-          "rating": 4,
-          "badge": null,
-          "summary": "デザイン、スライド、ビデオ、ゲーム制作まで対応する多機能クリエイティブAI。"
+          "summary": "世界で最も美しいAIモデルを構築すると評される画像生成AIラボ。"
         },
         {
           "id": "sora",
           "name": "Sora",
           "price": "サービス終了",
-          "newFeature": "【重要】2026年にサービス終了予定",
+          "newFeature": "サービス終了（2026年9月API停止）",
           "rating": 1,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。Web・アプリ版は2026年4月にサービス終了。"
+          "summary": "OpenAIの動画生成AI。Web/アプリ版はサービス終了済み。"
         }
       ]
     }
