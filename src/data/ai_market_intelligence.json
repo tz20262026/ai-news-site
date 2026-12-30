@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T16:35:35.775212+09:00",
-  "aiJudgment": "開発ツール市場は機能競争が激化。Replitが頭一つ抜ける。クリエイティブではSoraの終了でMidjourneyが独走態勢に。",
+  "updatedAt": "2026-12-30T16:03:39.111879+09:00",
+  "aiJudgment": "開発エージェントの進化が著しい。Replitが実用性で一歩リード。クリエイティブ分野はMidjourneyが王座を維持し、市場の成熟化が進む。",
   "segments": [
     {
       "id": "development",
@@ -10,43 +10,43 @@
         "name": "Replit Agent",
         "tagline": "今月の最強選択"
       },
-      "reason": "チャット経由でのアプリ構築、自己テスト・修正機能、最新情報へのWebアクセスなど、実用的な開発能力で他を圧倒。専門知識不要で本番環境レベルのアプリを構築できる点が評価された。",
+      "reason": "チャットでの対話を通じてアプリを構築し、自己テスト・修正まで行う高度な機能を持つ。実用的なアプリケーション開発に最も近いエージェントとして評価。",
       "tools": [
         {
           "id": "replit-agent",
           "name": "Replit Agent",
-          "price": "要問い合わせ",
-          "newFeature": "高度な思考と高出力モデルの有効化",
+          "price": "要問合せ",
+          "newFeature": "拡張思考とハイパワーモデル機能",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "チャットでアプリやウェブサイトを構築するAIコーディングエージェント。コーディング経験不要。"
-        },
-        {
-          "id": "lovable",
-          "name": "Lovable",
-          "price": "有料プランあり",
-          "newFeature": "新機能情報なし",
-          "rating": 4,
-          "badge": null,
-          "summary": "新しい製品や社内ツールを数分で構築できるアプリ＆ウェブサイトビルダー。"
+          "summary": "チャットでアプリを構築するAIコーディングエージェント。エンジニアチームのように動作。"
         },
         {
           "id": "manus",
           "name": "Manus",
-          "price": "有料プランあり",
-          "newFeature": "ゲーム作成、ビデオ作成機能が新登場",
+          "price": "プラン別",
+          "newFeature": "Manus 2.0発表、ゲーム・動画生成追加",
           "rating": 4,
           "badge": null,
-          "summary": "スライド、ウェブサイト、ゲーム、ビデオなど多様なコンテンツを生成するAI。"
+          "summary": "スライド、ウェブサイト、ゲーム、動画まで生成する多目的AIエージェント。"
         },
         {
           "id": "claude-code",
           "name": "Claude Code",
-          "price": "不明",
-          "newFeature": "新機能情報なし",
+          "price": "要問合せ",
+          "newFeature": "公式サイト公開",
           "rating": 3,
           "badge": null,
-          "summary": "Anthropicによるコーディング支援AI。詳細は現在韓国語情報のみ。"
+          "summary": "Anthropicによるコーディング支援AI。詳細はまだ不明だが期待値は高い。"
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "price": "要問合せ",
+          "newFeature": "公式サイトアクセス不可",
+          "rating": 1,
+          "badge": null,
+          "summary": "開発者向けツールと思われるが、現在サイトへのアクセスに問題が発生中。"
         }
       ]
     },
@@ -55,10 +55,10 @@
       "label": "事務効率化",
       "icon": "briefcase",
       "winner": {
-        "name": "該当なし",
+        "name": "Manus",
         "tagline": "今月の最強選択"
       },
-      "reason": "今月は事務効率化セグメントで特筆すべきアップデートや新ツールが観測されなかったため、勝者は選出されませんでした。",
+      "reason": "スライド作成など、開発以外の事務タスクもカバー。多機能性により、幅広い業務の効率化に貢献するポテンシャルを持つため選出。",
       "tools": []
     },
     {
@@ -69,25 +69,25 @@
         "name": "Midjourney",
         "tagline": "今月の最強選択"
       },
-      "reason": "競合のSoraがサービス終了を発表する中、Midjourneyは新たなプロジェクトを予告し、その地位を不動のものとした。圧倒的な品質と今後の展開への期待から選出。",
+      "reason": "画像生成AIとして圧倒的な品質と実績を誇る。今後のプロジェクト展開にも大きな期待が寄せられており、クリエイティブ分野のリーダーとして不動。",
       "tools": [
         {
           "id": "midjourney",
           "name": "Midjourney",
-          "price": "有料プランあり",
-          "newFeature": "新プロジェクトを複数テーマで準備中",
+          "price": "プラン別",
+          "newFeature": "新プロジェクトを複数テーマで順次公開予定",
           "rating": 5,
           "badge": "AI's Choice",
-          "summary": "世界で最も美しいAIモデルを構築すると評される画像生成AIラボ。"
+          "summary": "世界で最も美しいAIモデルを謳う画像生成AI。人間の精神性を増幅する。"
         },
         {
           "id": "sora",
           "name": "Sora",
-          "price": "サービス終了",
-          "newFeature": "サービス終了（2026年9月API停止）",
-          "rating": 1,
+          "price": "未公開",
+          "newFeature": "公式サイトアクセス不可",
+          "rating": 2,
           "badge": null,
-          "summary": "OpenAIの動画生成AI。Web/アプリ版はサービス終了済み。"
+          "summary": "OpenAIが開発するテキストtoビデオ生成AI。期待値は非常に高いが未公開。"
         }
       ]
     }
